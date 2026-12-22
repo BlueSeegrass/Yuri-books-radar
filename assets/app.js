@@ -6,26 +6,89 @@
   const STATUS_RANK = { preorder: 0, scheduled: 1, announced: 2, on_sale: 3 };
   const REGION_LABELS = { tw: "台版", jp: "日版" };
   const REGION_ORDER = [["", "全部地区"], ["tw", "台版"], ["jp", "日版"]];
+  const SPECIAL_VOL = { "全": 1, "上": 2, "中": 3, "下": 4 };
 
   const state = { q: "", region: "", status: "all", publisher: "", author: "", sort: "date_desc" };
   let books = [];
+  let seriesList = [];
+  let seriesByKey = new Map();
+  let zhMap = {};
+  let listScrollY = 0;
+  let showingDetail = false;
   const el = {};
   const $ = (id) => document.getElementById(id);
 
   const norm = (s) => (s == null ? "" : String(s)).normalize("NFKC").toLowerCase();
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const authorParts = (b) => (b.author || "").split(/[／/]/).map((s) => s.trim()).filter(Boolean);
-  const bookText = (b) => norm([b.display_name, b.title, b.volume, b.edition, b.author, b.publisher, b.imprint].filter(Boolean).join(" "));
 
-  function metricCounts() {
-    const c = { all: books.length, tw: 0, jp: 0, preorder: 0, scheduled: 0, announced: 0, on_sale: 0 };
+  /* ---------------- data -> series ---------------- */
+
+  function buildSeries() {
+    const map = new Map();
     for (const b of books) {
-      if (b.region === "tw") c.tw += 1;
-      else if (b.region === "jp") c.jp += 1;
-      if (c[b.status] != null) c[b.status] += 1;
+      const key = (b.region || "") + "|" + norm(b.title || "");
+      let s = map.get(key);
+      if (!s) { s = { key: key, region: b.region || "", title: b.title || "", books: [] }; map.set(key, s); }
+      s.books.push(b);
     }
-    return c;
+    seriesList = Array.from(map.values());
+    for (const s of seriesList) finalizeSeries(s);
+    seriesList.sort((a, b) => (a.title || "").localeCompare(b.title || "", "zh-Hans-CN"));
+    seriesByKey = new Map(seriesList.map((s) => [s.key, s]));
   }
+
+  function finalizeSeries(s) {
+    s.title_zh = s.region === "jp" ? (zhMap[s.title] || "") : "";
+    const auth = new Map(), pubs = [], imps = [];
+    const counts = { preorder: 0, scheduled: 0, announced: 0, on_sale: 0 };
+    const dates = [];
+    let upcomingDate = "";
+    let coverFile = "";
+    let coverScore = -1;
+    const hay = [s.title, s.title_zh];
+    for (const b of s.books) {
+      for (const a of authorParts(b)) auth.set(a, (auth.get(a) || 0) + 1);
+      if (b.publisher && pubs.indexOf(b.publisher) < 0) pubs.push(b.publisher);
+      if (b.imprint && imps.indexOf(b.imprint) < 0) imps.push(b.imprint);
+      const st = b.status || "announced";
+      counts[st] = (counts[st] || 0) + 1;
+      hay.push(b.display_name, b.title, b.edition, b.volume);
+      if (b.release_date) {
+        dates.push(b.release_date);
+        if ((st === "preorder" || st === "scheduled") && (!upcomingDate || b.release_date < upcomingDate)) upcomingDate = b.release_date;
+      }
+      if (b.cover_file) {
+        const stRank = st === "preorder" ? 3 : st === "scheduled" ? 2 : 1;
+        const dnum = b.release_date ? Number(b.release_date.replace(/-/g, "")) : 0;
+        const score = stRank * 1e8 + dnum;
+        if (score > coverScore) { coverScore = score; coverFile = b.cover_file; }
+      }
+    }
+    s.authors = Array.from(auth.keys()).join(" · ");
+    s.authorKeys = Array.from(auth.keys());
+    s.publishers = pubs;
+    s.imprints = imps;
+    s.counts = counts;
+    s.count = s.books.length;
+    s.cover = coverFile;
+    dates.sort();
+    s.minDate = dates.length ? dates[0] : "";
+    s.maxDate = dates.length ? dates[dates.length - 1] : "";
+    s.upcomingDate = upcomingDate;
+    s.topStatus = counts.preorder ? "preorder" : counts.scheduled ? "scheduled" : counts.announced ? "announced" : "on_sale";
+    s.topCount = counts[s.topStatus] || 0;
+    s.hay = norm(hay.filter(Boolean).join(" "));
+    const vols = new Set(), eds = new Set();
+    for (const b of s.books) {
+      if (b.volume != null && b.volume !== "") vols.add(String(b.volume));
+      if (b.edition) eds.add(b.edition);
+    }
+    s.volCount = vols.size;
+    s.edCount = eds.size;
+  }
+
+  /* ---------------- facets / filtering ---------------- */
 
   function fillSelect(node, options) {
     node.innerHTML = options.map((o) => '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>').join("");
@@ -35,60 +98,72 @@
     fillSelect(el.region, REGION_ORDER);
     const pub = new Map();
     const auth = new Map();
-    for (const b of books) {
-      if (b.publisher) pub.set(b.publisher, (pub.get(b.publisher) || 0) + 1);
-      for (const a of new Set(authorParts(b))) auth.set(a, (auth.get(a) || 0) + 1);
+    for (const s of seriesList) {
+      for (const p of s.publishers) pub.set(p, (pub.get(p) || 0) + 1);
+      for (const a of s.authorKeys) auth.set(a, (auth.get(a) || 0) + 1);
     }
     const byCount = (m) => Array.from(m.entries()).sort((x, y) => (y[1] - x[1]) || x[0].localeCompare(y[0], "zh-Hans-CN"));
     fillSelect(el.publisher, [["", "全部出版社"]].concat(byCount(pub).map(([k, n]) => [k, k + "（" + n + "）"])));
     fillSelect(el.author, [["", "全部作者"]].concat(byCount(auth).map(([k, n]) => [k, k + "（" + n + "）"])));
   }
 
-  function buildTabs(c) {
-    const tabs = [["all", "全部", c.all]];
-    for (const s of STATUS_TABS) if (c[s]) tabs.push([s, STATUS_LABELS[s], c[s]]);
+  function baseFiltered() {
+    const terms = norm(state.q).split(/\s+/).filter(Boolean);
+    return seriesList.filter((s) => {
+      if (state.region && s.region !== state.region) return false;
+      if (state.publisher && s.publishers.indexOf(state.publisher) < 0) return false;
+      if (state.author && s.authorKeys.indexOf(state.author) < 0) return false;
+      if (terms.length) {
+        for (const t of terms) if (s.hay.indexOf(t) < 0) return false;
+      }
+      return true;
+    });
+  }
+
+  function applyStatus(list) {
+    if (state.status === "all") return list.slice();
+    return list.filter((s) => (s.counts[state.status] || 0) > 0);
+  }
+
+  function sortSeries(list) {
+    const copy = list.slice();
+    if (state.sort === "title") {
+      copy.sort((a, b) => (a.title || "").localeCompare(b.title || "", "zh-Hans-CN"));
+      return copy;
+    }
+    if (state.sort === "date_asc") {
+      copy.sort((a, b) => (a.minDate || "9999").localeCompare(b.minDate || "9999"));
+      return copy;
+    }
+    if (state.sort === "upcoming") {
+      copy.sort((a, b) => {
+        const au = a.upcomingDate ? 0 : 1, bu = b.upcomingDate ? 0 : 1;
+        if (au !== bu) return au - bu;
+        if (a.upcomingDate && b.upcomingDate && a.upcomingDate !== b.upcomingDate) return a.upcomingDate.localeCompare(b.upcomingDate);
+        return (b.maxDate || "").localeCompare(a.maxDate || "");
+      });
+      return copy;
+    }
+    copy.sort((a, b) => (b.maxDate || "").localeCompare(a.maxDate || "") || (a.title || "").localeCompare(b.title || "", "zh-Hans-CN"));
+    return copy;
+  }
+
+  function hasActiveFilter() {
+    return !!(state.q || state.region || state.publisher || state.author || (state.status && state.status !== "all"));
+  }
+
+  function buildTabs(counts) {
+    const tabs = [["all", "全部", counts.all]];
+    for (const st of STATUS_TABS) {
+      const n = counts[st] || 0;
+      if (n > 0 || state.status === st) tabs.push([st, STATUS_LABELS[st], n]);
+    }
     el.tabs.innerHTML = tabs.map(([v, label, n]) =>
       '<button type="button" class="tab" role="tab" data-status="' + v + '" aria-selected="' + (state.status === v) + '">' + esc(label) + '<span class="count">' + n + '</span></button>'
     ).join("");
   }
 
-  function sortList(list) {
-    const copy = list.slice();
-    if (state.sort === "status") {
-      copy.sort((a, b) => ((STATUS_RANK[a.status] == null ? 9 : STATUS_RANK[a.status]) - (STATUS_RANK[b.status] == null ? 9 : STATUS_RANK[b.status]))
-        || ((a.release_date || "9999").localeCompare(b.release_date || "9999")));
-      return copy;
-    }
-    if (state.sort === "title") {
-      copy.sort((a, b) => (a.display_name || "").localeCompare(b.display_name || "", "zh-Hans-CN"));
-      return copy;
-    }
-    const dir = state.sort === "date_asc" ? 1 : -1;
-    copy.sort((a, b) => {
-      const an = !a.release_date, bn = !b.release_date;
-      if (an !== bn) return an ? 1 : -1;
-      return (a.release_date || "").localeCompare(b.release_date || "") * dir;
-    });
-    return copy;
-  }
-
-  function filtered() {
-    const terms = norm(state.q).split(/\s+/).filter(Boolean);
-    const out = books.filter((b) => {
-      if (state.status !== "all" && b.status !== state.status) return false;
-      if (state.region && b.region !== state.region) return false;
-      if (state.publisher && b.publisher !== state.publisher) return false;
-      if (state.author && !(b.author || "").includes(state.author)) return false;
-      if (terms.length) {
-        const hay = bookText(b);
-        for (const t of terms) if (!hay.includes(t)) return false;
-      }
-      return true;
-    });
-    return sortList(out);
-  }
-
-  function fmtDate(d) { return d ? d.replace(/-/g, ".") : ""; }
+  /* ---------------- rendering: list ---------------- */
 
   function sourceLabel(u) {
     try {
@@ -101,47 +176,154 @@
     return "来源 ↗";
   }
 
-  function cardHtml(b) {
-    const status = b.status || "announced";
-    const region = b.region || "";
-    const authors = authorParts(b).join(" · ");
-    const date = fmtDate(b.release_date);
-    const dateHtml = date
-      ? '<span class="date">' + esc(date) + (b.date_provisional ? '<em class="prov">暂定</em>' : '') + '</span>'
-      : '<span class="date none">出版日未定</span>';
-    const linkHtml = b.url
-      ? '<a class="src" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer">' + esc(sourceLabel(b.url)) + '</a>'
-      : '';
-    const metaBits = [];
-    if (authors) metaBits.push('<span class="author">' + esc(authors) + '</span>');
-    if (b.publisher) metaBits.push('<span class="pub">' + esc(b.publisher) + '</span>');
-    if (b.imprint) metaBits.push('<span class="imprint">' + esc(b.imprint) + '</span>');
-    return '<article class="card" data-status="' + esc(status) + '">'
-      + '<div class="card-pills">'
-      + '<span class="pill region-' + esc(region) + '">' + esc(REGION_LABELS[region] || region) + '</span>'
-      + '<span class="pill status-' + esc(status) + '">' + esc(STATUS_LABELS[status] || status) + '</span>'
-      + '</div>'
-      + '<h3 class="card-title">' + esc(b.display_name || b.title || "") + '</h3>'
-      + (metaBits.length ? '<p class="card-meta">' + metaBits.join('<span class="dot">·</span>') + '</p>' : '')
-      + '<div class="card-foot">' + dateHtml + linkHtml + '</div>'
-      + '</article>';
+  function shortTitle(s) {
+    const t = (s.title || "").replace(/[，,。、·！!？?：:；;（）()「」『』【】\s]/g, "");
+    return (t || s.title || "?").slice(0, 5);
   }
 
-  function hasActiveFilter() {
-    return !!(state.q || state.region || state.publisher || state.author || (state.status && state.status !== "all"));
+  function coverHtml(s, cls) {
+    const ph = '<div class="cover-ph"><b>' + esc(shortTitle(s)) + '</b></div>';
+    const img = s.cover ? '<img src="' + esc(s.cover) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '';
+    return '<div class="cover ' + (s.region === "jp" ? "cover-jp " : "") + (cls || "") + '">' + ph + img + '</div>';
+  }
+
+  function seriesCardHtml(s) {
+    const pills = '<span class="pill region-' + esc(s.region) + '">' + esc(REGION_LABELS[s.region] || s.region) + '</span>'
+      + '<span class="pill status-' + esc(s.topStatus) + '">' + esc(STATUS_LABELS[s.topStatus] || s.topStatus) + (s.topStatus !== "on_sale" && s.topCount > 1 ? " " + s.topCount : "") + '</span>';
+    const pubLine = [s.authors, s.publishers[0]].filter(Boolean).join(" · ");
+    return '<a class="scard" href="#s=' + encodeURIComponent(s.key) + '">'
+      + coverHtml(s)
+      + '<div class="scard-body">'
+      + '<div class="scard-pills">' + pills + '</div>'
+      + '<h3 class="scard-title">' + esc(s.title) + '</h3>'
+      + (s.title_zh ? '<p class="scard-zh">' + esc(s.title_zh) + '</p>' : '')
+      + '<p class="scard-meta">' + esc(pubLine) + '</p>'
+      + '<div class="scard-foot"><span>共 ' + s.count + ' 本</span><span class="more">查看 →</span></div>'
+      + '</div></a>';
   }
 
   function render() {
-    const list = filtered();
-    el.results.innerHTML = list.map(cardHtml).join("");
+    const base = baseFiltered();
+    const tabCounts = { all: base.length };
+    for (const st of STATUS_TABS) tabCounts[st] = base.filter((s) => (s.counts[st] || 0) > 0).length;
+    buildTabs(tabCounts);
+    const list = sortSeries(applyStatus(base));
+    el.results.innerHTML = list.map(seriesCardHtml).join("");
+    const totalBooks = list.reduce((n, s) => n + s.count, 0);
     el.results.hidden = list.length === 0;
     el.empty.hidden = list.length !== 0;
-    el.resultLine.innerHTML = '找到 <b>' + list.length + '</b> 本'
-      + (list.length !== books.length ? ' <span class="of">/ 共 ' + books.length + ' 本</span>' : '');
+    el.resultLine.innerHTML = '找到 <b>' + list.length + '</b> 个系列 · 共 <b>' + totalBooks + '</b> 本'
+      + (list.length !== seriesList.length ? ' <span class="of">/ 共 ' + seriesList.length + ' 个系列</span>' : '');
     el.reset.hidden = !hasActiveFilter();
     el.qClear.hidden = !state.q;
-    const tabs = el.tabs.querySelectorAll(".tab");
-    for (const t of tabs) t.setAttribute("aria-selected", String(t.getAttribute("data-status") === state.status));
+  }
+
+  /* ---------------- rendering: detail ---------------- */
+
+  function volLabel(v) {
+    if (v == null || v === "") return "單冊 / 其他";
+    if (v === "全") return "全一冊";
+    if (v === "上" || v === "中" || v === "下") return v + "冊";
+    if (/^\d+$/.test(v)) return "第 " + v + " 卷";
+    return String(v);
+  }
+
+  function cmpVol(a, b) {
+    const ga = (a === "" || a == null) ? 2 : (/^\d+$/.test(a) ? 0 : 1);
+    const gb = (b === "" || b == null) ? 2 : (/^\d+$/.test(b) ? 0 : 1);
+    if (ga !== gb) return ga - gb;
+    if (ga === 0) return Number(b) - Number(a);
+    if (ga === 1) {
+      const sa = SPECIAL_VOL[a] == null ? 50 : SPECIAL_VOL[a], sb = SPECIAL_VOL[b] == null ? 50 : SPECIAL_VOL[b];
+      if (sa !== sb) return sa - sb;
+      return String(a).localeCompare(String(b));
+    }
+    return 0;
+  }
+
+  function renderDetail(s) {
+    const groups = new Map();
+    for (const b of s.books) {
+      const v = (b.volume == null ? "" : String(b.volume));
+      if (!groups.has(v)) groups.set(v, []);
+      groups.get(v).push(b);
+    }
+    const vols = Array.from(groups.keys()).sort(cmpVol);
+
+    const pills = '<span class="pill region-' + esc(s.region) + '">' + esc(REGION_LABELS[s.region] || s.region) + '</span>'
+      + STATUS_TABS.filter((st) => s.counts[st]).map((st) => '<span class="pill status-' + st + '">' + esc(STATUS_LABELS[st]) + ' ' + s.counts[st] + '</span>').join("");
+    const pub = s.publishers.join(" / ") + (s.imprints.length ? " · " + s.imprints.join(" / ") : "");
+    const statBits = ["共 " + s.count + " 本"];
+    if (s.volCount > 1) statBits.push(s.volCount + " 个卷次");
+    if (s.edCount) statBits.push(s.edCount + " 种限定版");
+
+    let html = '<div class="dhead">' + coverHtml(s, "dcover")
+      + '<div class="dinfo"><div class="pills">' + pills + '</div>'
+      + '<h2 class="dtitle">' + esc(s.title) + '</h2>'
+      + (s.title_zh ? '<p class="dzh">' + esc(s.title_zh) + '</p>' : '')
+      + (s.authors ? '<p class="dmeta"><span>作者</span>' + esc(s.authors) + '</p>' : '')
+      + '<p class="dmeta"><span>出版社</span>' + esc(pub) + '</p>'
+      + '<p class="dmeta"><span>收录</span>' + esc(statBits.join(" · ")) + '</p>'
+      + '</div></div>';
+
+    html += '<div class="vols">';
+    for (const v of vols) {
+      const rows = groups.get(v).slice().sort((a, b) => {
+        const ae = a.edition || "", be = b.edition || "";
+        if (!ae && be) return -1;
+        if (ae && !be) return 1;
+        return ae.localeCompare(be, "zh-Hans-CN");
+      });
+      html += '<section class="vol">'
+        + '<header class="vol-head"><h3>' + esc(volLabel(v)) + '</h3><span class="vol-count">' + rows.length + ' 个版本</span></header>'
+        + '<ul class="edlist">';
+      for (const b of rows) {
+        const st = b.status || "announced";
+        const date = b.release_date ? b.release_date.replace(/-/g, ".") : "";
+        const price = b.price || b.list_price || "";
+        const meta = [];
+        if (date) meta.push('<span class="ed-date">出版日 ' + esc(date) + (b.date_provisional ? '<em class="prov">暂定</em>' : '') + '</span>');
+        else meta.push('<span class="ed-date none">出版日未定</span>');
+        if (price) meta.push('<span class="ed-price">' + esc(price) + '</span>');
+        html += '<li class="ed">'
+          + '<div class="ed-main"><div class="ed-top"><span class="ed-name">' + esc(b.edition || "普通版") + '</span>'
+          + '<span class="pill status-' + esc(st) + '">' + esc(STATUS_LABELS[st] || st) + '</span></div>'
+          + '<div class="ed-sub">' + meta.join('<span class="dot">·</span>') + '</div></div>'
+          + (b.url ? '<a class="src" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer">' + esc(sourceLabel(b.url)) + '</a>' : '')
+          + '</li>';
+      }
+      html += '</ul></section>';
+    }
+    html += '</div>';
+    el.detail.innerHTML = html;
+  }
+
+  /* ---------------- routing ---------------- */
+
+  function route() {
+    const m = (location.hash || "").match(/^#s=(.+)$/);
+    if (m) {
+      let key = "";
+      try { key = decodeURIComponent(m[1]); } catch (e) { key = ""; }
+      const s = seriesByKey.get(key);
+      if (s) {
+        if (!showingDetail) listScrollY = window.scrollY || 0;
+        showingDetail = true;
+        el.listView.hidden = true;
+        el.detailView.hidden = false;
+        renderDetail(s);
+        window.scrollTo(0, 0);
+        document.title = s.title + " · 百合新刊雷达";
+        return;
+      }
+    }
+    const wasDetail = showingDetail;
+    showingDetail = false;
+    el.detailView.hidden = true;
+    el.listView.hidden = false;
+    el.detail.innerHTML = "";
+    document.title = "百合新刊雷达 · 台版 / 日版百合新书情报";
+    if (wasDetail) setTimeout(() => window.scrollTo(0, listScrollY), 0);
   }
 
   function resetAll() {
@@ -165,37 +347,53 @@
     });
     el.reset.addEventListener("click", resetAll);
     el.emptyReset.addEventListener("click", resetAll);
+    el.backBtn.addEventListener("click", () => { location.hash = ""; });
+    window.addEventListener("hashchange", route);
     document.addEventListener("keydown", (ev) => {
       const tag = document.activeElement ? document.activeElement.tagName : "";
-      if (ev.key === "/" && !/^(INPUT|SELECT|TEXTAREA)$/.test(tag)) { ev.preventDefault(); el.q.focus(); }
+      if (ev.key === "/" && !/^(INPUT|SELECT|TEXTAREA)$/.test(tag) && !showingDetail) { ev.preventDefault(); el.q.focus(); }
       if (ev.key === "Escape" && document.activeElement === el.q) { el.q.value = ""; state.q = ""; render(); }
     });
   }
 
+  function fillHero(data) {
+    const all = books;
+    const nSeries = seriesList.length;
+    const tw = all.filter((b) => b.region === "tw").length;
+    const jp = all.filter((b) => b.region === "jp").length;
+    const pre = all.filter((b) => b.status === "preorder").length;
+    const sch = all.filter((b) => b.status === "scheduled" || b.status === "announced").length;
+    const ts = (data.updated_at || "").replace("T", " ").slice(0, 16);
+    el.heroMeta.textContent = "数据更新于 " + (ts || "—") + "（北京时间） ｜ 每 2 小时自动抓取";
+    const stats = [["系列", nSeries], ["收录", all.length + " 本"], ["台版", tw], ["日版", jp], ["预购中", pre], ["已定档", sch]];
+    el.statRow.innerHTML = stats.filter((s) => s[1] !== 0 && s[1] !== "0 本").map((s) => '<li>' + s[0] + '<b>' + s[1] + '</b></li>').join("");
+  }
+
   async function init() {
+    el.listView = $("list-view"); el.detailView = $("detail-view"); el.detail = $("detail"); el.backBtn = $("back-btn");
     el.q = $("q"); el.qClear = $("q-clear"); el.tabs = $("status-tabs"); el.region = $("f-region");
     el.publisher = $("f-publisher"); el.author = $("f-author"); el.sort = $("f-sort"); el.reset = $("reset");
     el.results = $("results"); el.empty = $("empty"); el.emptyReset = $("empty-reset"); el.resultLine = $("result-line");
     el.heroMeta = $("hero-meta"); el.statRow = $("stat-row"); el.error = $("load-error");
     bind();
     try {
-      const res = await fetch("data/books.json", { cache: "no-store" });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      const data = await res.json();
+      const dataRes = await fetch("data/books.json", { cache: "no-store" });
+      if (!dataRes.ok) throw new Error("HTTP " + dataRes.status);
+      const data = await dataRes.json();
+      try {
+        const zhRes = await fetch("data/title_zh.json", { cache: "no-store" });
+        if (zhRes.ok) zhMap = await zhRes.json();
+      } catch (e) { zhMap = {}; }
       books = Object.values(data.books || {});
-      books.sort((a, b) => (a.display_name || "").localeCompare(b.display_name || "", "zh-Hans-CN"));
-      const c = metricCounts();
-      const ts = (data.updated_at || "").replace("T", " ").slice(0, 16);
-      el.heroMeta.textContent = "数据更新于 " + (ts || "—") + "（北京时间） ｜ 每 2 小时自动抓取";
-      const stats = [["全部", c.all], ["台版", c.tw], ["日版", c.jp], ["预购中", c.preorder], ["已定档", c.scheduled + c.announced], ["已发售", c.on_sale]];
-      el.statRow.innerHTML = stats.filter((s) => s[1] > 0).map((s) => '<li>' + s[0] + '<b>' + s[1] + '</b></li>').join("");
+      buildSeries();
+      fillHero(data);
       buildFacets();
-      buildTabs(c);
       render();
+      route();
     } catch (err) {
       el.heroMeta.textContent = "数据加载失败";
       el.error.hidden = false;
-      el.error.textContent = "读取 data/books.json 失败：" + (err && err.message ? err.message : err) + "。请刷新页面重试。";
+      el.error.textContent = "读取数据失败：" + (err && err.message ? err.message : err) + "。请刷新页面重试。";
     }
   }
 
