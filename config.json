@@ -1,15 +1,4 @@
 {
-  "site_name": "百合新刊雷达",
-  "timezone": "Asia/Shanghai",
-  "digest_hour": 21,
-  "watch": {
-    "tags": [
-      "yuri"
-    ],
-    "publishers": [],
-    "authors": [],
-    "series": []
-  },
   "sources": {
     "tongli_yotei": {
       "enabled": true
