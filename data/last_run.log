@@ -1,3 +1,3 @@
-failed run: 2026-12-22T13:11:07Z
+failed run: 2026-12-22T13:12:23Z
 [radar] ERROR: SMTP 发信失败（已尝试端口 [465, 587]）：SMTPServerDisconnected: Connection unexpectedly closed。常见原因：授权码不是最新/填错，或 QQ 邮箱把 POP3/SMTP 服务关了；重新生成授权码并更新 SMTP_PASS 后再试。
-[radar] env: SMTP_HOST='smtp.qq.com' SMTP_PORT='465' SMTP_USER[len=17 at=True space=False qq=True 163=False] SMTP_PASS[len=16 space=False ascii=True alpha=False alnum=False h=62826b16] MAIL_TO[len=17 at=True space=False] MAIL_FROM[len=17 at=True space=False]
+[radar] env: SMTP_HOST='smtp.qq.com' SMTP_PORT='465' SMTP_USER[len=17 at=True space=False qq=True 163=False] SMTP_PASS[len=16 space=False ascii=True alpha=True alnum=True h=ae4f5e18] MAIL_TO[len=17 at=True space=False] MAIL_FROM[len=17 at=True space=False]
