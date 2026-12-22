@@ -11,6 +11,21 @@ def smtp_configured() -> bool:
     return all(os.environ.get(k) for k in ("SMTP_HOST", "SMTP_USER", "SMTP_PASS", "MAIL_TO"))
 
 
+def env_diagnostics() -> str:
+    """Masked description of SMTP_* env vars (lengths/flags only - never values)."""
+    def v(name):
+        return os.environ.get(name) or ""
+
+    host, port, user, pw, to, frm = v("SMTP_HOST"), v("SMTP_PORT"), v("SMTP_USER"), v("SMTP_PASS"), v("MAIL_TO"), v("MAIL_FROM")
+    return (
+        f"SMTP_HOST={host!r} SMTP_PORT={port!r} "
+        f"SMTP_USER[len={len(user)} at={'@' in user} space={any(c.isspace() for c in user)} qq={user.strip().lower().endswith('@qq.com')} 163={user.strip().lower().endswith('@163.com')}] "
+        f"SMTP_PASS[len={len(pw)} space={any(c.isspace() for c in pw)} ascii={pw.isascii()} alpha={pw.isalpha()} alnum={pw.isalnum()}] "
+        f"MAIL_TO[len={len(to)} at={'@' in to} space={any(c.isspace() for c in to)}] "
+        f"MAIL_FROM[len={len(frm)} at={'@' in frm} space={any(c.isspace() for c in frm)}]"
+    )
+
+
 def _send_via(host: str, port: int, user: str, password: str, msg: EmailMessage, timeout: int = 30) -> None:
     if port == 465:
         with smtplib.SMTP_SSL(host, port, timeout=timeout) as s:

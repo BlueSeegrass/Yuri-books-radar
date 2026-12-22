@@ -32,6 +32,7 @@ def run(args) -> int:
     today = now.date()
     today_iso = today.isoformat()
     print(f"[radar] {now.isoformat(timespec='seconds')} first_run={first_run}")
+    print("[radar] env:", mailer.env_diagnostics())
 
     items, errors, stats = fetch_all(cfg, log=print)
     for e in errors:
@@ -105,6 +106,7 @@ def send_test_email(args) -> int:
     if not store["books"]:
         print("[radar] store is empty - run a dry-run first")
         return 1
+    print("[radar] env:", mailer.env_diagnostics())
     now = now_cst()
     subject, html, text = digest_mod.build_digest(store, [], cfg, now.date(), first_run=True, calendar_days=45)
     if args.dry_run:
