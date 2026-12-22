@@ -59,7 +59,7 @@ jobs:
         if: failure()
         run: |
           mkdir -p data
-          cp radar-run.log data/last_run.log 2>/dev/null || true
+          { echo "failed run: $(date -u +%FT%TZ)"; cat radar-run.log 2>/dev/null; } > data/last_run.log || true
           git config user.name "yuri-books-radar-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/last_run.log

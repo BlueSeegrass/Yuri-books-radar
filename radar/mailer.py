@@ -16,11 +16,14 @@ def env_diagnostics() -> str:
     def v(name):
         return os.environ.get(name) or ""
 
+    import hashlib
+
     host, port, user, pw, to, frm = v("SMTP_HOST"), v("SMTP_PORT"), v("SMTP_USER"), v("SMTP_PASS"), v("MAIL_TO"), v("MAIL_FROM")
+    pw_hash = hashlib.sha256(pw.encode("utf-8", "ignore")).hexdigest()[:8] if pw else "-"
     return (
         f"SMTP_HOST={host!r} SMTP_PORT={port!r} "
         f"SMTP_USER[len={len(user)} at={'@' in user} space={any(c.isspace() for c in user)} qq={user.strip().lower().endswith('@qq.com')} 163={user.strip().lower().endswith('@163.com')}] "
-        f"SMTP_PASS[len={len(pw)} space={any(c.isspace() for c in pw)} ascii={pw.isascii()} alpha={pw.isalpha()} alnum={pw.isalnum()}] "
+        f"SMTP_PASS[len={len(pw)} space={any(c.isspace() for c in pw)} ascii={pw.isascii()} alpha={pw.isalpha()} alnum={pw.isalnum()} h={pw_hash}] "
         f"MAIL_TO[len={len(to)} at={'@' in to} space={any(c.isspace() for c in to)}] "
         f"MAIL_FROM[len={len(frm)} at={'@' in frm} space={any(c.isspace() for c in frm)}]"
     )
