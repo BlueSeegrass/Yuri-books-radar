@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>百合新刊雷达 · 台版 / 日版百合新书情报</title>
+  <meta name="description" content="台版与日版百合新书情报汇总：按出版社、作者、关键词搜索筛选，查看预购、定档与发售信息。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker">YURI BOOKS RADAR</p>
+      <h1>百合新刊雷达</h1>
+      <p class="lead">台版 × 日版 · 百合新书情报站</p>
+      <p class="hero-meta" id="hero-meta">正在读取数据…</p>
+      <ul class="stat-row" id="stat-row" aria-label="数据概览"></ul>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="筛选与搜索">
+      <div class="search-row">
+        <label class="search-box">
+          <span class="visually-hidden">搜索</span>
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="搜索书名 / 作者 / 出版社…（按 / 聚焦）" autocomplete="off" spellcheck="false" aria-label="搜索书名、作者或出版社">
+          <button id="q-clear" type="button" class="clear-btn" aria-label="清空搜索" hidden>×</button>
+        </label>
+      </div>
+
+      <div class="tabs" id="status-tabs" role="tablist" aria-label="按状态筛选"></div>
+
+      <div class="filters">
+        <label class="field"><span>地区</span><select id="f-region"></select></label>
+        <label class="field"><span>出版社</span><select id="f-publisher"></select></label>
+        <label class="field"><span>作者</span><select id="f-author"></select></label>
+        <label class="field"><span>排序</span>
+          <select id="f-sort">
+            <option value="date_desc">出版日：新 → 旧</option>
+            <option value="date_asc">出版日：旧 → 新</option>
+            <option value="status">状态：可买的在前</option>
+            <option value="title">书名排序</option>
+          </select>
+        </label>
+        <button id="reset" type="button" class="reset-btn" hidden>清除筛选</button>
+      </div>
+
+      <p class="result-line" id="result-line" aria-live="polite"></p>
+    </section>
+
+    <section id="results" class="grid" aria-label="书目列表"></section>
+
+    <div id="empty" class="empty" hidden>
+      <p class="empty-title">没有找到符合条件的书</p>
+      <p>换个关键词，或者清除筛选看看全部。</p>
+      <button id="empty-reset" type="button" class="primary-btn">清除全部筛选</button>
+    </div>
+    <div id="load-error" class="empty" hidden></div>
+
+    <noscript><p class="empty">这个页面需要启用 JavaScript 才能显示书目。</p></noscript>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>数据来源：東立 · 金石堂 · 一迅社 · 楽天ブックス ｜ GitHub Actions 每 2 小时自动抓取更新</p>
+      <p><a href="https://github.com/BlueSeegrass/Yuri-books-radar" target="_blank" rel="noopener noreferrer">GitHub 仓库</a> · 数据文件 data/books.json</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
