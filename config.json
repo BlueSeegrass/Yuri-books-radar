@@ -1,0 +1,30 @@
+{
+  "site_name": "新刊哨兵",
+  "timezone": "Asia/Shanghai",
+  "digest_hour": 21,
+  "watch": {
+    "tags": [
+      "yuri"
+    ],
+    "publishers": [],
+    "authors": [],
+    "series": []
+  },
+  "sources": {
+    "tongli_yotei": {
+      "enabled": true
+    },
+    "kingstone_gl": {
+      "enabled": true,
+      "max_pages": 3
+    },
+    "yurihime_news": {
+      "enabled": true,
+      "max_age_days": 150
+    },
+    "rakuten_yurihime": {
+      "enabled": true,
+      "keyword": "百合姫コミックス"
+    }
+  }
+}

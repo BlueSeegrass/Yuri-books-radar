@@ -1,0 +1,59 @@
+name: shinkan-radar
+
+on:
+  schedule:
+    - cron: "15 */2 * * *"   # every 2h at :15 UTC; the ~22:15 Beijing run sends the daily digest
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: "发一封测试/初始化摘要邮件（不动状态、不抓取）"
+        type: boolean
+        default: false
+      force_digest:
+        description: "立即生成一份日报（不等到 21 点）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shinkan-radar
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run radar
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          TZ: Asia/Shanghai
+        run: |
+          if [ "${{ inputs.test_email }}" = "true" ]; then
+            python -m radar test-email
+          else
+            python -m radar run ${{ inputs.force_digest && '--force-digest' || '' }}
+          fi
+      - name: Commit state
+        run: |
+          git config user.name "shinkan-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/books.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: update $(date -u +%FT%TZ)"
+            git push
+          fi
