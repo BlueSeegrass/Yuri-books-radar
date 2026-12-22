@@ -7,7 +7,7 @@ from datetime import date, timedelta
 from . import rules
 from .util import display_name
 
-SITE_NAME = "新刊哨兵"
+SITE_NAME = "百合新刊雷达"
 PAGE_BG = "#f3f4f6"
 CARD_BG = "#ffffff"
 REGION_COLORS = {"tw": "#2563eb", "jp": "#db2777"}
@@ -86,7 +86,7 @@ def _wrap_html(body_html: str, preheader: str = "") -> str:
 <tr><td align="center" style="padding:18px 10px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;">
 <tr><td style="padding:4px 2px 12px 2px;">
-  <div style="font-size:20px;font-weight:800;color:#111827;">{SITE_NAME} <span style="font-size:13px;font-weight:500;color:#6b7280;">· 百合新刊邮件雷达</span></div>
+  <div style="font-size:20px;font-weight:800;color:#111827;">{SITE_NAME} <span style="font-size:13px;font-weight:500;color:#6b7280;">· 台版 / 日版 百合新书提醒</span></div>
 </td></tr>
 <tr><td>{body_html}</td></tr>
 <tr><td style="padding:10px 2px 0 2px;font-size:12px;color:#9ca3af;line-height:1.7;">

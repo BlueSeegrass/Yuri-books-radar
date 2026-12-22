@@ -1,4 +1,4 @@
-name: shinkan-radar
+name: yuri-books-radar
 
 on:
   schedule:
@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: shinkan-radar
+  group: yuri-books-radar
   cancel-in-progress: false
 
 jobs:
@@ -50,7 +50,7 @@ jobs:
           fi
       - name: Commit state
         run: |
-          git config user.name "shinkan-radar-bot"
+          git config user.name "yuri-books-radar-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/books.json
           if ! git diff --cached --quiet; then

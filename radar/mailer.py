@@ -21,7 +21,7 @@ def send_email(subject: str, html: str, text: str) -> None:
 
     msg = EmailMessage()
     msg["Subject"] = subject
-    msg["From"] = formataddr(("新刊哨兵", mail_from))
+    msg["From"] = formataddr(("百合新刊雷达", mail_from))
     msg["To"] = mail_to
     msg["Date"] = formatdate(localtime=True)
     msg.set_content(text)

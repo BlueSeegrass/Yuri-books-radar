@@ -134,7 +134,7 @@ def show_status(args) -> int:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(prog="radar", description="新刊哨兵：台版/日版百合新刊监控")
+    ap = argparse.ArgumentParser(prog="radar", description="百合新刊雷达：台版/日版百合新书监控")
     ap.add_argument("action", nargs="?", default="run", choices=["run", "status", "test-email"])
     ap.add_argument("--dry-run", action="store_true", help="不发信，把邮件预览写到 outbox/ 并更新状态")
     ap.add_argument("--force-digest", action="store_true", help="不等到 21 点，立即生成日报")

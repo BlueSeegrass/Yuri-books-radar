@@ -3,7 +3,7 @@ AI做出来的一个东西 用来去抓出版社有关百合书籍的情报 想�
 
 ---
 
-## 新刊哨兵 · 实现说明
+## 百合新刊雷达 · 实现说明
 
 仓库：BlueSeegrass/Yuri-books-radar
 
@@ -34,7 +34,7 @@ AI做出来的一个东西 用来去抓出版社有关百合书籍的情报 想�
 
 ## 部署到 GitHub Actions（第一次）
 
-1. 在 GitHub 新建一个空仓库，名字 shinkan-radar，建议 Private，不要勾选 Add a README。
+1. 在 GitHub 新建一个空仓库，名字 Yuri-books-radar，建议 Private。
 2. 把本项目 push 上去（如果还没配 SSH key，见聊天里的说明）。
 3. 仓库 Settings → Secrets and variables → Actions → New repository secret，逐个添加：
    - SMTP_HOST = smtp.qq.com
@@ -43,7 +43,7 @@ AI做出来的一个东西 用来去抓出版社有关百合书籍的情报 想�
    - SMTP_PASS = QQ邮箱 SMTP 授权码（QQ邮箱网页版：设置 → 账号 → 开启 POP3/SMTP 服务 → 生成授权码）
    - MAIL_TO = 你的QQ邮箱
    - MAIL_FROM = 你的QQ邮箱
-4. 仓库 Actions 页签 → 启用 workflows → 选 shinkan-radar → Run workflow：勾选 test_email 跑一次（会收到一封「初始化完成」摘要邮件，用来验证 SMTP 和整条链路）；想立刻看日报就勾 force_digest。
+4. 仓库 Actions 页签 → 启用 workflows → 选 yuri-books-radar → Run workflow：勾选 test_email 跑一次（会收到一封「初始化完成」摘要邮件，用来验证 SMTP 和整条链路）；想立刻看日报就勾 force_digest。
 5. 之后每 2 小时自动跑一次，抓取结果会以 data/books.json 提交回仓库。
 
 ## 本地运行（开发用；校园网需要开 VPN 才连得上这些站）

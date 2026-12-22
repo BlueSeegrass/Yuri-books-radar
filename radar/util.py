@@ -1,4 +1,4 @@
-"""Shared helpers for 新刊哨兵."""
+"""Shared helpers for 百合新刊雷达."""
 from __future__ import annotations
 
 import re
