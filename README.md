@@ -1,9 +1,10 @@
 # Yuri-books-radar
----
+
+台版 / 日版百合新书监控：GitHub Actions 定时抓取 → 分级邮件通知（QQ 邮箱）。
 
 ## 百合新刊雷达 · 实现说明
 
-仓库：BlueSeegrass/Yuri-books-radar
+仓库：BlueSeegrass/Yuri-books-radar（public）
 
 免费版：GitHub Actions 每 2 小时抓一次台版/日版「百合」新书信息，按规则发到 QQ 邮箱。以后想做网站时，data/books.json 可以直接当数据源。
 
@@ -32,7 +33,7 @@
 
 ## 部署到 GitHub Actions（第一次）
 
-1. 在 GitHub 新建一个空仓库，名字 Yuri-books-radar，建议 Private。
+1. 在 GitHub 新建一个空仓库，名字 Yuri-books-radar。public / private 都可以：公开仓库的 Actions 分钟数不限（本项目现在就是 public），私有仓库每月有 2000 分钟免费额度。
 2. 把本项目 push 上去（如果还没配 SSH key，见聊天里的说明）。
 3. 仓库 Settings → Secrets and variables → Actions → New repository secret，逐个添加：
    - SMTP_HOST = smtp.qq.com
@@ -56,7 +57,3 @@
 - 个人自用、低频抓取：每源每 2 小时 1 次，金石堂最多翻 3 页。
 - 页面改版时解析可能失效；单个来源失败不会影响其他来源，也不会把「抓取失败」当成「今天没新书」。
 - 日期以来源页面为准；不提供自动下单。
-=======
-# Yuri-books-radar
-AI做出来的一个东西 用来去抓出版社有关百合书籍的情报 想做是因为现在我买台版和日版的书全靠自己刷到
->>>>>>> origin/main
