@@ -46,7 +46,7 @@ AI做出来的一个东西 用来去抓出版社有关百合书籍的情报 想�
 4. 仓库 Actions 页签 → 启用 workflows → 选 yuri-books-radar → Run workflow：勾选 test_email 跑一次（会收到一封「初始化完成」摘要邮件，用来验证 SMTP 和整条链路）；想立刻看日报就勾 force_digest。
 5. 之后每 2 小时自动跑一次，抓取结果会以 data/books.json 提交回仓库。
 
-## 本地运行（开发用；校园网需要开 VPN 才连得上这些站）
+## 本地运行
 
     python3 -m venv .venv
     .venv/bin/pip install -r requirements.txt
