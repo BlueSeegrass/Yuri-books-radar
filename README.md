@@ -31,7 +31,9 @@
 - digest_hour: 默认 21（北京时间）。
 - sources.*.enabled: 单独关掉某个来源。
 
-## 部署到 GitHub Actions（第一次）
+## 部署到 GitHub Actions
+
+**自己从头搭（仓库主人）**
 
 1. 在 GitHub 新建一个空仓库，名字 Yuri-books-radar。public / private 都可以：公开仓库的 Actions 分钟数不限（本项目现在就是 public），私有仓库每月有 2000 分钟免费额度。
 2. 把本项目 push 上去（如果还没配 SSH key，见聊天里的说明）。
@@ -44,6 +46,18 @@
    - MAIL_FROM = 你的QQ邮箱
 4. 仓库 Actions 页签 → 启用 workflows → 选 yuri-books-radar → Run workflow：勾选 test_email 跑一次（会收到一封「初始化完成」摘要邮件，用来验证 SMTP 和整条链路）；想立刻看日报就勾 force_digest。
 5. 之后每 2 小时自动跑一次，抓取结果会以 data/books.json 提交回仓库。
+
+（本仓库已经做完第 1、2 步；作为仓库主人，只需要第 3–5 步。）
+
+**别人想用：Fork 一份自己的，独立运行**
+
+1. 打开 BlueSeegrass/Yuri-books-radar，点右上角 Fork 到自己的账号。
+2. 在你自己 fork 出来的仓库里，按上面第 3 步添加 6 个 Secrets（填**你自己**的 QQ 邮箱和授权码）。
+3. 打开 Actions 页签，点「I understand my workflows, go ahead and enable them」启用工作流。
+4. 选 yuri-books-radar → Run workflow → 勾 test_email 跑一次验证。
+5. 之后每 2 小时自动跑一次；关注范围（追哪些作者/系列/出版社）改你自己仓库里的 config.json。
+
+不需要找仓库主（BlueSeegrass）要邮箱或授权码：Secrets 不会随 fork 复制，fork 是独立的一份，数据也提交在你自己的 fork 里。只想看数据、不想要邮件的话，直接浏览仓库里的 data/books.json 就行。
 
 ## 本地运行
 
