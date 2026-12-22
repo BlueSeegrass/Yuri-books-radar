@@ -1210,54 +1210,6 @@
         }
       ]
     },
-    "tw:淺蔥色的saudade(02)【首刷贈特典卡】:": {
-      "id": "tw:淺蔥色的saudade(02)【首刷贈特典卡】:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "淺蔥色的Saudade(02)【首刷贈特典卡】",
-      "volume": null,
-      "edition": null,
-      "display_name": "淺蔥色的Saudade(02)【首刷贈特典卡】",
-      "author": "サクタロー",
-      "publisher": "天光出版",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-12-09",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/12/09 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462344605/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-22T21:17:55+08:00",
-      "updated_at": "2026-12-22T19:25:30+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462344605/",
-          "status_raw": "2026/12/09 出版",
-          "last_seen": "2026-12-22T21:17:55+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ]
-    },
     "tw:融雪與百子蓮:2": {
       "id": "tw:融雪與百子蓮:2",
       "region": "tw",
@@ -2731,54 +2683,6 @@
           "first_seen": "2026-12-22T19:25:30+08:00",
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoyLCJQdWJEYXRlIjoiMjAyNi0xMC0yOVQwMDowMDowMCIsIlNQcmljZSI6MTQyLCJLbUNvZGUiOiIyMDE5NDYyMjc4OTkzIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462230489/",
-          "status_raw": "2026/10/02 出版",
-          "last_seen": "2026-12-22T21:17:55+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ]
-    },
-    "tw:與妳相戀到生命盡頭(豪華):9:首刷限定版": {
-      "id": "tw:與妳相戀到生命盡頭(豪華):9:首刷限定版",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "與妳相戀到生命盡頭 (豪華 )",
-      "volume": "9",
-      "edition": "首刷限定版",
-      "display_name": "與妳相戀到生命盡頭 (豪華 ) 9（首刷限定版）",
-      "author": "あおのなち",
-      "publisher": "東立",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-10-02",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/10/02 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462230519/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-22T21:17:55+08:00",
-      "updated_at": "2026-12-22T19:25:30+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoyLCJQdWJEYXRlIjoiMjAyNi0xMC0yOVQwMDowMDowMCIsIlNQcmljZSI6MTQyLCJLbUNvZGUiOiIyMDE5NDYyMjc4OTkzIn0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462230519/",
           "status_raw": "2026/10/02 出版",
           "last_seen": "2026-12-22T21:17:55+08:00"
         }
@@ -4268,54 +4172,6 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoyLCJQdWJEYXRlIjoiMjAyNi0xMC0yOVQwMDowMDowMCIsIlNQcmljZSI6MTQyLCJLbUNvZGUiOiIyMDE5NDYyMjc4OTkzIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462127765/",
           "status_raw": "2026/07/10 出版",
-          "last_seen": "2026-12-22T21:17:55+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ]
-    },
-    "tw:淺蔥色的saudade(01)【首刷贈特典明信片】:": {
-      "id": "tw:淺蔥色的saudade(01)【首刷贈特典明信片】:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "淺蔥色的Saudade(01)【首刷贈特典明信片】",
-      "volume": null,
-      "edition": null,
-      "display_name": "淺蔥色的Saudade(01)【首刷贈特典明信片】",
-      "author": "サクタロー",
-      "publisher": "天光出版",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-07-08",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/07/08 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462136750/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-22T21:17:55+08:00",
-      "updated_at": "2026-12-22T19:25:30+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoyLCJQdWJEYXRlIjoiMjAyNi0xMC0yOVQwMDowMDowMCIsIlNQcmljZSI6MTQyLCJLbUNvZGUiOiIyMDE5NDYyMjc4OTkzIn0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462136750/",
-          "status_raw": "2026/07/08 出版",
           "last_seen": "2026-12-22T21:17:55+08:00"
         }
       },

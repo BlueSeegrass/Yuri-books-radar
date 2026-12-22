@@ -47,6 +47,8 @@ def parse_yotei(html: str, url: str = URL):
             "publisher": "東立",
             "imprint": series or None,
             "isbn": None,
+            "cover": None,
+            "price": ("NT$" + price) if price else None,
             "release_date": None,
             "date_provisional": False,
             "status": "announced",

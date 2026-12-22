@@ -38,9 +38,8 @@ def norm_key(s: str) -> str:
     return s
 
 
-_EDITION_PAREN_RE = re.compile(
-    r"[（(]\s*((?:首刷|初回|限定|特裝|特装|愛藏|爱藏|新裝|新装|典藏|完全|盒裝|盒装|套書|套书)[^）)]{0,12}?版[^）)]{0,10})\s*[）)]"
-)
+_EDITION_PAREN_RE = re.compile(r"[（(]\s*([^（）()]{0,12}(?:版|限定|特典|附錄)[^（）()]{0,12})\s*[）)]")
+_EDITION_BRACKET_RE = re.compile(r"【\s*([^】]{0,18}(?:首刷|特典|限定|附錄|版)[^】]{0,12})\s*】")
 _EDITION_WORDS_RE = re.compile(
     r"(首刷限定版|首刷附錄版|首刷书盒版|首刷書盒版|特裝版|特装版|愛藏版|爱藏版|新裝版|新装版|典藏版|完全版|限定版)"
 )
@@ -53,15 +52,17 @@ def extract_edition(title: str):
     def _take(m):
         nonlocal edition
         if edition is None:
-            edition = m.group(1).strip()
+            edition = re.sub(r"\s+", " ", m.group(1)).strip()
         return " "
 
-    t = _EDITION_PAREN_RE.sub(_take, title or "")
+    t = _EDITION_BRACKET_RE.sub(_take, title or "")
+    t = _EDITION_PAREN_RE.sub(_take, t)
     if edition is None:
         m = _EDITION_WORDS_RE.search(t)
         if m:
             edition = m.group(1)
             t = t.replace(edition, " ")
+    t = re.sub(r"[（(]\s*[）)]", " ", t)
     return re.sub(r"\s+", " ", t).strip(), edition
 
 

@@ -1,6 +1,7 @@
 """金石堂網路書店：中文書 > 漫畫 > GL /百合（出版日期新到舊）。"""
 from __future__ import annotations
 
+import re
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -33,6 +34,21 @@ def parse_cards(html: str, page_url: str, today=None):
             continue
         author_el = card.select_one(".author a")
         pub_el = card.select_one(".publish a")
+        cover_el = card.select_one(".coverbox img")
+        cover = None
+        if cover_el:
+            src = (cover_el.get("src") or "").strip()
+            if src.startswith("//"):
+                src = "https:" + src
+            if src.startswith("http") and "noimg" not in src:
+                cover = src
+        price = None
+        price_el = card.select_one(".priceset")
+        if price_el:
+            ptext = price_el.get_text(" ", strip=True)
+            mm = re.search(r"特價\s*([\d,]+)\s*元", ptext) or re.search(r"定價\s*([\d,]+)\s*元", ptext) or re.search(r"([\d,]+)\s*元", ptext)
+            if mm:
+                price = "NT$" + mm.group(1).replace(",", "")
         clean, edition = extract_edition(raw_title)
         base, vol = extract_volume(clean)
         items.append({
@@ -49,6 +65,8 @@ def parse_cards(html: str, page_url: str, today=None):
             "publisher": pub_el.get_text(strip=True) if pub_el else None,
             "imprint": None,
             "isbn": None,
+            "cover": cover,
+            "price": price,
             "release_date": d,
             "date_provisional": is_month_end(d),
             "status": "scheduled" if d > today else "on_sale",

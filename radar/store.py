@@ -61,6 +61,9 @@ def merge_items(store: dict, items: list):
                 "publisher": raw.get("publisher"),
                 "imprint": raw.get("imprint"),
                 "isbn": raw.get("isbn"),
+                "cover": raw.get("cover"),
+                "price": raw.get("price"),
+                "cover_file": None,
                 "release_date": rd_iso,
                 "date_provisional": bool(raw.get("date_provisional")),
                 "status": raw.get("status") or "announced",
@@ -80,7 +83,7 @@ def merge_items(store: dict, items: list):
             continue
 
         changed = False
-        for key in ("author", "publisher", "imprint", "isbn", "note", "list_price", "url", "lang"):
+        for key in ("author", "publisher", "imprint", "isbn", "note", "list_price", "price", "cover", "url", "lang"):
             val = raw.get(key)
             if val and not book.get(key):
                 book[key] = val

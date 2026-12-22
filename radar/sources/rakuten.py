@@ -27,6 +27,20 @@ def _parse_item(it, today):
     if m:
         imprint = m.group(1).strip()
         cleaned = raw_title[: m.start()].strip()
+    cover = None
+    img_el = it.select_one(".rbcomp__item-list__item__image img")
+    if img_el:
+        src = (img_el.get("src") or "").strip()
+        if src.startswith("//"):
+            src = "https:" + src
+        if src.startswith("http") and "noimage" not in src:
+            cover = re.sub(r"downsize=\d+:\*", "downsize=400:*", src)
+    price = None
+    pr_el = it.select_one(".rbcomp__price")
+    if pr_el:
+        pm = re.search(r"([\d,]+)\s*円", pr_el.get_text(" ", strip=True))
+        if pm:
+            price = "¥" + pm.group(1).replace(",", "")
     clean, edition = extract_edition(cleaned)
     base, vol = extract_volume(clean)
     author_el = it.select_one(".rbcomp__item-list__item__author")
@@ -85,6 +99,8 @@ def _parse_item(it, today):
         "publisher": publisher or "一迅社",
         "imprint": imprint,
         "isbn": isbn,
+        "cover": cover,
+        "price": price,
         "release_date": release,
         "date_provisional": provisional,
         "status": status,

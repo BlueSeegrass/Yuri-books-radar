@@ -20,8 +20,25 @@ _ENTRY_RE = re.compile(
 _DATE_RE = re.compile(r"(\d{1,2})月\s*(\d{1,2})日")
 
 
-def parse_monthly_post(content_text: str, post_date, today):
+_COVER_IMG_RE = re.compile(r'『(?P<title>[^』]+)』.{0,260}?<img[^>]+src="(?P<src>[^"]+)"', re.S)
+
+
+def extract_covers(body_html: str) -> dict:
+    """Map title -> cover image URL from the raw article HTML (first image after each 『title』)."""
+    covers = {}
+    for m in _COVER_IMG_RE.finditer(body_html or ""):
+        title = m.group("title").strip()
+        src = m.group("src").strip()
+        if src.startswith("/"):
+            src = "https://www.ichijinsha.co.jp" + src
+        if src.startswith("http") and title not in covers:
+            covers[title] = src
+    return covers
+
+
+def parse_monthly_post(content_text: str, post_date, today, covers=None):
     """Parse one '百合姫コミックスN月刊のお知らせ' body into item dicts."""
+    covers = covers or {}
     text = re.sub(r"\s+", " ", content_text)
     items = []
     for m in _ENTRY_RE.finditer(text):
@@ -34,6 +51,8 @@ def parse_monthly_post(content_text: str, post_date, today):
             release = post_date.replace(year=year, month=month, day=day)
         except ValueError:
             continue
+        pm = re.search(r"定価[：:]\s*([\d,]+)円", m.group("lead"))
+        price = ("¥" + pm.group(1).replace(",", "")) if pm else None
         vol_raw = ascii_digits(m.group("vol")).strip()
         vol = str(int(vol_raw)) if vol_raw.isdigit() else (vol_raw or None)
         kind = m.group("kind").strip()
@@ -55,6 +74,8 @@ def parse_monthly_post(content_text: str, post_date, today):
             "publisher": "一迅社",
             "imprint": "百合姫コミックス" if kind.lower() == "yhc" else kind,
             "isbn": None,
+            "cover": covers.get(title),
+            "price": price,
             "release_date": release,
             "date_provisional": False,
             "status": "scheduled" if release >= today else "on_sale",
@@ -90,7 +111,7 @@ def parse_news(html: str, today=None, max_age_days: int = 150):
             continue
         stats["monthly_posts"] += 1
         art_id = art.get("id") or ""
-        got = parse_monthly_post(body.get_text(" "), post_date, today)
+        got = parse_monthly_post(body.get_text(" "), post_date, today, covers=extract_covers(str(body)))
         for it in got:
             it["url"] = f"{NEWS_URL}#{art_id}" if art_id else NEWS_URL
             it["note"] = f"{it['note']} / {title}（{post_date.isoformat()}）"

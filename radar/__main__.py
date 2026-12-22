@@ -7,7 +7,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from . import rules, store as store_mod
+from . import covers, rules, store as store_mod
 from .sources import fetch_all
 from .util import iso_now, now_cst
 
@@ -33,7 +33,8 @@ def run(args) -> int:
         return 1
 
     n_new, n_upd = store_mod.merge_items(store, items)
-    store["runs"].append({"at": iso_now(), "stats": stats, "errors": errors, "new": n_new, "updated": n_upd})
+    cover_stats = covers.ensure_covers(store, base, log=print)
+    store["runs"].append({"at": iso_now(), "stats": stats, "errors": errors, "new": n_new, "updated": n_upd, **cover_stats})
     store["runs"] = store["runs"][-store_mod.MAX_RUNS:]
     store_mod.save_store(data_path, store)
     print(f"[radar] done. items={len(items)} new={n_new} updated={n_upd} books={len(store['books'])} errors={len(errors)}")
