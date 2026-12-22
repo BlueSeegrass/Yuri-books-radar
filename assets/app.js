@@ -3,7 +3,6 @@
 
   const STATUS_LABELS = { preorder: "预购中", scheduled: "已定档", announced: "预告", on_sale: "已发售" };
   const STATUS_TABS = ["preorder", "scheduled", "announced", "on_sale"];
-  const STATUS_RANK = { preorder: 0, scheduled: 1, announced: 2, on_sale: 3 };
   const REGION_LABELS = { tw: "台版", jp: "日版" };
   const REGION_ORDER = [["", "全部地区"], ["tw", "台版"], ["jp", "日版"]];
   const SPECIAL_VOL = { "全": 1, "上": 2, "中": 3, "下": 4 };
@@ -13,14 +12,29 @@
   let seriesList = [];
   let seriesByKey = new Map();
   let zhMap = {};
+  let overrides = { labels: {}, adult_keywords: [], adult_titles: [], exclude_keywords: [], exclude_titles: [] };
+  let adultOk = false;
+  let pendingAdult = null;
   let listScrollY = 0;
   let showingDetail = false;
+  let currentSeries = null;
   const el = {};
   const $ = (id) => document.getElementById(id);
 
   const norm = (s) => (s == null ? "" : String(s)).normalize("NFKC").toLowerCase();
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const authorParts = (b) => (b.author || "").split(/[／/]/).map((s) => s.trim()).filter(Boolean);
+
+  /* ---------------- overrides: labels / adult / exclude ---------------- */
+
+  function hitList(hay, words, titles) {
+    const h = norm(hay);
+    for (const w of words || []) if (w && h.indexOf(norm(w)) >= 0) return true;
+    for (const t of titles || []) if (t && h === norm(t)) return true;
+    return false;
+  }
+  function isExcludedTitle(t) { return hitList(t, overrides.exclude_keywords, overrides.exclude_titles); }
+  function isAdultTitle(t) { return hitList(t, overrides.adult_keywords, overrides.adult_titles); }
 
   /* ---------------- data -> series ---------------- */
 
@@ -32,11 +46,23 @@
       if (!s) { s = { key: key, region: b.region || "", title: b.title || "", books: [] }; map.set(key, s); }
       s.books.push(b);
     }
-    seriesList = Array.from(map.values());
-    for (const s of seriesList) finalizeSeries(s);
+    seriesList = [];
+    for (const s of map.values()) {
+      const titles = [s.title].concat(s.books.map((b) => b.title || ""));
+      if (titles.some(isExcludedTitle)) continue;           // 性转百合 / 百破 等：完全排除
+      s.adult = titles.some(isAdultTitle);                  // 18+：只在限制级专区出现
+      const lb = (overrides.labels || {})[s.key];
+      s.labels = Array.isArray(lb) ? lb : [];
+      s.edge = s.labels.indexOf("edge") >= 0 || titles.some((t) => norm(t).indexOf("鐵球與鎖鏈") >= 0 || norm(t).indexOf("铁球与锁链") >= 0);
+      finalizeSeries(s);
+      seriesList.push(s);
+    }
     seriesList.sort((a, b) => (a.title || "").localeCompare(b.title || "", "zh-Hans-CN"));
     seriesByKey = new Map(seriesList.map((s) => [s.key, s]));
   }
+
+  function normalSeries() { return seriesList.filter((s) => !s.adult); }
+  function adultSeries() { return seriesList.filter((s) => s.adult); }
 
   function finalizeSeries(s) {
     s.title_zh = s.region === "jp" ? (zhMap[s.title] || "") : "";
@@ -98,7 +124,7 @@
     fillSelect(el.region, REGION_ORDER);
     const pub = new Map();
     const auth = new Map();
-    for (const s of seriesList) {
+    for (const s of normalSeries()) {
       for (const p of s.publishers) pub.set(p, (pub.get(p) || 0) + 1);
       for (const a of s.authorKeys) auth.set(a, (auth.get(a) || 0) + 1);
     }
@@ -109,7 +135,7 @@
 
   function baseFiltered() {
     const terms = norm(state.q).split(/\s+/).filter(Boolean);
-    return seriesList.filter((s) => {
+    return normalSeries().filter((s) => {
       if (state.region && s.region !== state.region) return false;
       if (state.publisher && s.publishers.indexOf(state.publisher) < 0) return false;
       if (state.author && s.authorKeys.indexOf(state.author) < 0) return false;
@@ -189,7 +215,9 @@
 
   function seriesCardHtml(s) {
     const pills = '<span class="pill region-' + esc(s.region) + '">' + esc(REGION_LABELS[s.region] || s.region) + '</span>'
-      + '<span class="pill status-' + esc(s.topStatus) + '">' + esc(STATUS_LABELS[s.topStatus] || s.topStatus) + (s.topStatus !== "on_sale" && s.topCount > 1 ? " " + s.topCount : "") + '</span>';
+      + '<span class="pill status-' + esc(s.topStatus) + '">' + esc(STATUS_LABELS[s.topStatus] || s.topStatus) + (s.topStatus !== "on_sale" && s.topCount > 1 ? " " + s.topCount : "") + '</span>'
+      + (s.edge ? '<span class="pill pill-edge">GL / 边缘题材</span>' : '')
+      + (s.adult ? '<span class="pill pill-r18">18+ 限制级</span>' : '');
     const pubLine = [s.authors, s.publishers[0]].filter(Boolean).join(" · ");
     return '<a class="scard" href="#s=' + encodeURIComponent(s.key) + '">'
       + coverHtml(s)
@@ -210,12 +238,21 @@
     const list = sortSeries(applyStatus(base));
     el.results.innerHTML = list.map(seriesCardHtml).join("");
     const totalBooks = list.reduce((n, s) => n + s.count, 0);
+    const totalNormal = normalSeries().length;
     el.results.hidden = list.length === 0;
     el.empty.hidden = list.length !== 0;
     el.resultLine.innerHTML = '找到 <b>' + list.length + '</b> 个系列 · 共 <b>' + totalBooks + '</b> 本'
-      + (list.length !== seriesList.length ? ' <span class="of">/ 共 ' + seriesList.length + ' 个系列</span>' : '');
+      + (list.length !== totalNormal ? ' <span class="of">/ 共 ' + totalNormal + ' 个系列</span>' : '');
     el.reset.hidden = !hasActiveFilter();
     el.qClear.hidden = !state.q;
+  }
+
+  function renderAdult() {
+    const list = adultSeries().slice().sort((a, b) => (b.maxDate || "").localeCompare(a.maxDate || "") || (a.title || "").localeCompare(b.title || "", "zh-Hans-CN"));
+    el.adultResults.innerHTML = list.map(seriesCardHtml).join("");
+    if (!el.adultResults.innerHTML) {
+      el.adultResults.innerHTML = '<p class="empty">暂时没有 18+ 作品。</p>';
+    }
   }
 
   /* ---------------- rendering: detail ---------------- */
@@ -251,7 +288,9 @@
     const vols = Array.from(groups.keys()).sort(cmpVol);
 
     const pills = '<span class="pill region-' + esc(s.region) + '">' + esc(REGION_LABELS[s.region] || s.region) + '</span>'
-      + STATUS_TABS.filter((st) => s.counts[st]).map((st) => '<span class="pill status-' + st + '">' + esc(STATUS_LABELS[st]) + ' ' + s.counts[st] + '</span>').join("");
+      + STATUS_TABS.filter((st) => s.counts[st]).map((st) => '<span class="pill status-' + st + '">' + esc(STATUS_LABELS[st]) + ' ' + s.counts[st] + '</span>').join("")
+      + (s.edge ? '<span class="pill pill-edge">GL / 边缘题材</span>' : '')
+      + (s.adult ? '<span class="pill pill-r18">18+ 限制级</span>' : '');
     const pub = s.publishers.join(" / ") + (s.imprints.length ? " · " + s.imprints.join(" / ") : "");
     const statBits = ["共 " + s.count + " 本"];
     if (s.volCount > 1) statBits.push(s.volCount + " 个卷次");
@@ -264,6 +303,7 @@
       + (s.authors ? '<p class="dmeta"><span>作者</span>' + esc(s.authors) + '</p>' : '')
       + '<p class="dmeta"><span>出版社</span>' + esc(pub) + '</p>'
       + '<p class="dmeta"><span>收录</span>' + esc(statBits.join(" · ")) + '</p>'
+      + (s.edge ? '<p class="dmeta"><span>题材</span>GL 分类下的跨界 / 边缘题材（如性别认同、酷儿议题），是否算百合见仁见智，请自行判断。</p>' : '')
       + '</div></div>';
 
     html += '<div class="vols">';
@@ -298,29 +338,54 @@
     el.detail.innerHTML = html;
   }
 
-  /* ---------------- routing ---------------- */
+  /* ---------------- routing & 18+ gate ---------------- */
+
+  function setView(which) {
+    el.listView.hidden = which !== "list";
+    el.adultView.hidden = which !== "adult";
+    el.detailView.hidden = which !== "detail";
+  }
+
+  function showGate(next) { pendingAdult = next || null; el.gate.hidden = false; }
+  function hideGate() { el.gate.hidden = true; pendingAdult = null; }
 
   function route() {
-    const m = (location.hash || "").match(/^#s=(.+)$/);
+    const h = location.hash || "";
+    if (h === "#adult") {
+      if (!adultOk) { setView("list"); showGate({ type: "adult" }); return; }
+      hideGate();
+      showingDetail = false;
+      currentSeries = null;
+      setView("adult");
+      renderAdult();
+      window.scrollTo(0, 0);
+      document.title = "18+ 限制级专区 · 百合新刊雷达";
+      return;
+    }
+    const m = h.match(/^#s=(.+)$/);
     if (m) {
       let key = "";
       try { key = decodeURIComponent(m[1]); } catch (e) { key = ""; }
       const s = seriesByKey.get(key);
       if (s) {
+        if (s.adult && !adultOk) { showGate({ type: "detail", key: key }); return; }
+        hideGate();
         if (!showingDetail) listScrollY = window.scrollY || 0;
         showingDetail = true;
-        el.listView.hidden = true;
-        el.detailView.hidden = false;
+        currentSeries = s;
+        el.backBtn.textContent = s.adult ? "← 返回限制级专区" : "← 返回系列列表";
+        setView("detail");
         renderDetail(s);
         window.scrollTo(0, 0);
         document.title = s.title + " · 百合新刊雷达";
         return;
       }
     }
+    hideGate();
     const wasDetail = showingDetail;
     showingDetail = false;
-    el.detailView.hidden = true;
-    el.listView.hidden = false;
+    currentSeries = null;
+    setView("list");
     el.detail.innerHTML = "";
     document.title = "百合新刊雷达 · 台版 / 日版百合新书情报";
     if (wasDetail) setTimeout(() => window.scrollTo(0, listScrollY), 0);
@@ -347,30 +412,56 @@
     });
     el.reset.addEventListener("click", resetAll);
     el.emptyReset.addEventListener("click", resetAll);
-    el.backBtn.addEventListener("click", () => { location.hash = ""; });
+    el.backBtn.addEventListener("click", () => { location.hash = (currentSeries && currentSeries.adult) ? "#adult" : ""; });
+    el.adultEntry.addEventListener("click", () => {
+      if (location.hash === "#adult") route(); else location.hash = "#adult";
+    });
+    el.adultBack.addEventListener("click", () => { location.hash = ""; });
+    el.gateEnter.addEventListener("click", () => {
+      adultOk = true;
+      const p = pendingAdult;
+      hideGate();
+      if (p && p.type === "detail") { route(); }
+      else if (location.hash === "#adult") { route(); }
+      else { location.hash = "#adult"; }
+    });
+    el.gateCancel.addEventListener("click", () => {
+      hideGate();
+      if (location.hash) location.hash = ""; else setView("list");
+    });
     window.addEventListener("hashchange", route);
     document.addEventListener("keydown", (ev) => {
       const tag = document.activeElement ? document.activeElement.tagName : "";
-      if (ev.key === "/" && !/^(INPUT|SELECT|TEXTAREA)$/.test(tag) && !showingDetail) { ev.preventDefault(); el.q.focus(); }
+      if (ev.key === "/" && !/^(INPUT|SELECT|TEXTAREA)$/.test(tag) && !el.listView.hidden) { ev.preventDefault(); el.q.focus(); }
       if (ev.key === "Escape" && document.activeElement === el.q) { el.q.value = ""; state.q = ""; render(); }
     });
   }
 
   function fillHero(data) {
-    const all = books;
-    const nSeries = seriesList.length;
-    const tw = all.filter((b) => b.region === "tw").length;
-    const jp = all.filter((b) => b.region === "jp").length;
-    const pre = all.filter((b) => b.status === "preorder").length;
-    const sch = all.filter((b) => b.status === "scheduled" || b.status === "announced").length;
+    const normal = normalSeries();
+    const normalBooks = normal.reduce((n, s) => n + s.count, 0);
+    const tw = normal.filter((s) => s.region === "tw").reduce((n, s) => n + s.count, 0);
+    const jp = normal.filter((s) => s.region === "jp").reduce((n, s) => n + s.count, 0);
+    const pre = normal.reduce((n, s) => n + (s.counts.preorder || 0), 0);
+    const sch = normal.reduce((n, s) => n + (s.counts.scheduled || 0) + (s.counts.announced || 0), 0);
     const ts = (data.updated_at || "").replace("T", " ").slice(0, 16);
     el.heroMeta.textContent = "数据更新于 " + (ts || "—") + "（北京时间） ｜ 每 2 小时自动抓取";
-    const stats = [["系列", nSeries], ["收录", all.length + " 本"], ["台版", tw], ["日版", jp], ["预购中", pre], ["已定档", sch]];
+    const stats = [["系列", normal.length], ["收录", normalBooks + " 本"], ["台版", tw], ["日版", jp], ["预购中", pre], ["已定档", sch]];
     el.statRow.innerHTML = stats.filter((s) => s[1] !== 0 && s[1] !== "0 本").map((s) => '<li>' + s[0] + '<b>' + s[1] + '</b></li>').join("");
   }
 
+  async function fetchJson(url, fallback) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) return fallback;
+      return await res.json();
+    } catch (e) { return fallback; }
+  }
+
   async function init() {
-    el.listView = $("list-view"); el.detailView = $("detail-view"); el.detail = $("detail"); el.backBtn = $("back-btn");
+    el.listView = $("list-view"); el.adultView = $("adult-view"); el.detailView = $("detail-view"); el.detail = $("detail"); el.backBtn = $("back-btn");
+    el.adultResults = $("adult-results"); el.adultEntry = $("adult-entry"); el.adultBack = $("adult-back");
+    el.gate = $("adult-gate"); el.gateEnter = $("gate-enter"); el.gateCancel = $("gate-cancel");
     el.q = $("q"); el.qClear = $("q-clear"); el.tabs = $("status-tabs"); el.region = $("f-region");
     el.publisher = $("f-publisher"); el.author = $("f-author"); el.sort = $("f-sort"); el.reset = $("reset");
     el.results = $("results"); el.empty = $("empty"); el.emptyReset = $("empty-reset"); el.resultLine = $("result-line");
@@ -380,10 +471,9 @@
       const dataRes = await fetch("data/books.json", { cache: "no-store" });
       if (!dataRes.ok) throw new Error("HTTP " + dataRes.status);
       const data = await dataRes.json();
-      try {
-        const zhRes = await fetch("data/title_zh.json", { cache: "no-store" });
-        if (zhRes.ok) zhMap = await zhRes.json();
-      } catch (e) { zhMap = {}; }
+      zhMap = await fetchJson("data/title_zh.json", {}) || {};
+      const ov = await fetchJson("data/overrides.json", null);
+      if (ov && typeof ov === "object") overrides = Object.assign({}, overrides, ov);
       books = Object.values(data.books || {});
       buildSeries();
       fillHero(data);

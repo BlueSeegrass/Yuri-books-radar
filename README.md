@@ -10,7 +10,14 @@
 - 筛选与排序：状态标签（预购中 / 已定档 / 已发售）、地区（台版/日版）、出版社、作者；出版日新→旧、即将发售优先、旧→新、书名
 - 详情页带 hash 链接（#s=…），可直接分享；返回列表保留筛选与滚动位置
 - 文件：index.html、assets/style.css、assets/app.js、assets/favicon.svg、.nojekyll
-- 数据：data/books.json（含 price、cover、cover_file 字段）；data/title_zh.json（日版作品中文译名表，新日版作品可往这里加）；assets/covers/（脚本自动下载并压缩到 260px 宽的封面缓存）
+- 数据：data/books.json（含 price、cover、cover_file 字段）；data/title_zh.json（日版作品中文译名表）；data/overrides.json（显示规则，见下）；assets/covers/（脚本自动下载并压缩到 260px 宽的封面缓存）
+
+## 显示规则（data/overrides.json）
+
+- labels：系列标签。例："tw|鐵球與鎖鏈": ["edge"] → 卡片与详情页显示「GL / 边缘题材」并附说明（金石堂 GL 分类下的跨界/酷儿题材，是否算百合由读者判断）
+- adult_titles / adult_keywords：完全 18+ 的作品 → 只在「18+ 限制级专区」出现（首页入口 → 18+ 确认弹层后可见）；正常列表、搜索、标签计数、统计都不显示也不计入。只是沾一点性描写的不列入
+- exclude_keywords / exclude_titles：完全排除（性转百合、百破 等），不显示也不计入统计
+- 匹配时忽略大小写、全半角与空格；系列标题或其中任一本书的标题命中即生效
 - 数据更新后（bot 提交 data/books.json）GitHub Pages 会自动重建，不用改 workflow
 
 ## 抓取

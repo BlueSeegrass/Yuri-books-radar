@@ -6,8 +6,7 @@ on:
     paths:
       - "index.html"
       - "assets/**"
-      - "data/books.json"
-      - "data/title_zh.json"
+      - "data/**"
       - ".github/workflows/deploy-site.yml"
   workflow_dispatch:
 

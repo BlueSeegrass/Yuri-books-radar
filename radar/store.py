@@ -83,6 +83,12 @@ def merge_items(store: dict, items: list):
             continue
 
         changed = False
+        if raw.get("cover") and not book.get("cover_file") and raw.get("cover") != book.get("cover"):
+            book["cover"] = raw["cover"]
+            changed = True
+        if raw.get("price") and raw.get("price") != book.get("price"):
+            book["price"] = raw["price"]
+            changed = True
         for key in ("author", "publisher", "imprint", "isbn", "note", "list_price", "price", "cover", "url", "lang"):
             val = raw.get(key)
             if val and not book.get(key):

@@ -1,0 +1,29 @@
+{
+  "_comment": "网站显示规则：labels=系列标签(edge=GL/边缘题材)；adult_titles/adult_keywords=完全 18+ 作品（只在 18+ 专区显示）；exclude_keywords/exclude_titles=完全排除（如性转百合、百破等）。只是沾一点性描写的（如《澈底馴服嘴硬不服輸美少女的百合情節》）不列入 18+。",
+  "labels": {
+    "tw|鐵球與鎖鏈": [
+      "edge"
+    ]
+  },
+  "adult_keywords": [
+    "えっち",
+    "エッチ",
+    "色色"
+  ],
+  "adult_titles": [
+    "嬌寵纏綿 百合合輯",
+    "不記得昨天的愛愛嗎？ 百合色色短篇集",
+    "一夜纏綿 百合合輯",
+    "極限OL和女大學生的〇〇故事",
+    "獻給妳的施虐之愛"
+  ],
+  "exclude_keywords": [
+    "性转",
+    "性轉",
+    "百破",
+    "百合破坏",
+    "百合破壞",
+    "百合破壊"
+  ],
+  "exclude_titles": []
+}

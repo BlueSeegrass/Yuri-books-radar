@@ -38,6 +38,10 @@ def parse_cards(html: str, page_url: str, today=None):
         cover = None
         if cover_el:
             src = (cover_el.get("src") or "").strip()
+            onerr = cover_el.get("onerror") or ""
+            mm = re.search(r"https://assets\.kingstone\.com\.tw/prodassets/[0-9a-f]+m?\.jpg", onerr)
+            if mm:
+                src = mm.group(0)  # prodassets CDN URL works better than /book/images/product/
             if src.startswith("//"):
                 src = "https:" + src
             if src.startswith("http") and "noimg" not in src:

@@ -16,6 +16,7 @@
       <p class="lead">台版 × 日版 · 百合新书情报站</p>
       <p class="hero-meta" id="hero-meta">正在读取数据…</p>
       <ul class="stat-row" id="stat-row" aria-label="数据概览"></ul>
+      <button id="adult-entry" class="r18-entry" type="button"><span class="r18-mark">18+</span>限制级专区</button>
     </div>
   </header>
 
@@ -61,9 +62,30 @@
       <div id="load-error" class="empty" hidden></div>
     </div>
 
+    <div id="adult-view" hidden>
+      <button id="adult-back" type="button" class="back-btn">← 返回全部系列</button>
+      <div class="adult-banner">
+        <span class="r18-mark">18+</span>
+        <div><b>限制级专区</b><br>以下为成人向（R18）作品，仅限年满 18 岁人士浏览；正常列表、搜索与统计中不会显示这些作品。</div>
+      </div>
+      <section id="adult-results" class="shelf" aria-label="18+ 系列列表"></section>
+    </div>
+
     <div id="detail-view" hidden>
       <button id="back-btn" type="button" class="back-btn">← 返回系列列表</button>
       <div id="detail"></div>
+    </div>
+
+    <div id="adult-gate" class="gate" hidden role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <div class="gate-card">
+        <div class="gate-mark">18+</div>
+        <h2 id="gate-title">限制级内容</h2>
+        <p>接下来的内容包含成人向（R18）作品，仅限年满 18 岁人士浏览。<br>未满 18 岁请立即离开。</p>
+        <div class="gate-actions">
+          <button id="gate-enter" type="button" class="gate-ok">我已年满 18 岁，进入</button>
+          <button id="gate-cancel" type="button" class="gate-no">返回</button>
+        </div>
+      </div>
     </div>
 
     <noscript><p class="empty">这个页面需要启用 JavaScript 才能显示书目。</p></noscript>
