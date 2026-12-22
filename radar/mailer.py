@@ -1,4 +1,4 @@
-"""Minimal SMTP delivery for QQ Mail / 163 / Gmail (SSL or STARTTLS)."""
+"""Minimal SMTP delivery for QQ Mail / 163 / Gmail (SSL + STARTTLS fallback)."""
 from __future__ import annotations
 
 import os
@@ -9,6 +9,20 @@ from email.utils import formataddr, formatdate
 
 def smtp_configured() -> bool:
     return all(os.environ.get(k) for k in ("SMTP_HOST", "SMTP_USER", "SMTP_PASS", "MAIL_TO"))
+
+
+def _send_via(host: str, port: int, user: str, password: str, msg: EmailMessage, timeout: int = 30) -> None:
+    if port == 465:
+        with smtplib.SMTP_SSL(host, port, timeout=timeout) as s:
+            s.login(user, password)
+            s.send_message(msg)
+    else:
+        with smtplib.SMTP(host, port, timeout=timeout) as s:
+            s.ehlo()
+            s.starttls()
+            s.ehlo()
+            s.login(user, password)
+            s.send_message(msg)
 
 
 def send_email(subject: str, html: str, text: str) -> None:
@@ -27,13 +41,23 @@ def send_email(subject: str, html: str, text: str) -> None:
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
 
+    ports = [port]
     if port == 465:
-        with smtplib.SMTP_SSL(host, port, timeout=30) as s:
-            s.login(user, password)
-            s.send_message(msg)
-    else:
-        with smtplib.SMTP(host, port, timeout=30) as s:
-            s.ehlo()
-            s.starttls()
-            s.login(user, password)
-            s.send_message(msg)
+        ports.append(587)  # fallback: QQ Mail sometimes drops the SSL login from overseas runner IPs
+
+    last_exc = None
+    for p in ports:
+        try:
+            _send_via(host, p, user, password, msg)
+            return
+        except smtplib.SMTPAuthenticationError as exc:
+            raise RuntimeError(
+                "SMTP 登录被拒（认证失败）：请确认 SMTP_USER 是完整邮箱、SMTP_PASS 是最新生成的 16 位 QQ 邮箱授权码"
+            ) from exc
+        except (smtplib.SMTPException, OSError) as exc:
+            last_exc = exc
+    raise RuntimeError(
+        "SMTP 发信失败（已尝试端口 %s）：%s: %s。常见原因：授权码不是最新/填错，"
+        "或 QQ 邮箱把 POP3/SMTP 服务关了；重新生成授权码并更新 SMTP_PASS 后再试。"
+        % (ports, type(last_exc).__name__, last_exc)
+    ) from last_exc
