@@ -81,8 +81,8 @@ def ensure_covers(store: dict, root, log=print, max_workers: int = 6) -> dict:
     if not todo:
         return stats
 
-    def _kingstone_detail_cover(book: dict):
-        """Fallback: fetch the Kingstone product page and use its og:image (prodassets CDN)."""
+    def _kingstone_detail_candidates(book: dict):
+        """Fallback: fetch the Kingstone product page and return candidate cover URLs (og:image, m-variant, prodassets)."""
         page_url = None
         for meta in (book.get("sources") or {}).values():
             iu = meta.get("item_url") or ""
@@ -92,24 +92,32 @@ def ensure_covers(store: dict, root, log=print, max_workers: int = 6) -> dict:
         if not page_url and "kingstone.com.tw/basic/" in (book.get("url") or ""):
             page_url = book.get("url")
         if not page_url:
-            return None
+            return []
         try:
             headers = dict(DEFAULT_HEADERS)
             headers["Accept"] = "text/html,application/xhtml+xml,*/*;q=0.8"
+            headers["Referer"] = page_url
             resp = requests.get(page_url, headers=headers, timeout=25)
             if resp.status_code != 200:
-                return None
-            m = re.search(r'<meta[^>]+property="og:image"[^>]+content="(https://[^"]+)"', resp.text)
-            if not m:
-                m = re.search(r'(https://assets\.kingstone\.com\.tw/prodassets/[0-9a-zA-Z_]+\.jpg)', resp.text)
-            if not m:
-                return None
-            url = m.group(1) if m.groups() else m.group(0)
-            if "noimg" in url or "restricted" in url:
-                return None
-            return url
+                return []
+            html = resp.text
         except Exception:
-            return None
+            return []
+        out = []
+        m = re.search(r'<meta[^>]+property="og:image"[^>]+content="(https://[^"]+)"', html)
+        if m:
+            og = m.group(1)
+            if "noimg" not in og and "restricted" not in og:
+                out.append(og)
+                if og.endswith(".jpg"):
+                    out.append(og[:-4] + "m.jpg")
+        for mm in re.finditer(r'https://assets\.kingstone\.com\.tw/prodassets/[0-9a-zA-Z_]+\.jpg', html):
+            u = mm.group(0)
+            if u not in out:
+                out.append(u)
+            if len(out) >= 8:
+                break
+        return out
 
     fail_detail = []
     failed_books = []
@@ -137,17 +145,24 @@ def ensure_covers(store: dict, root, log=print, max_workers: int = 6) -> dict:
     for b, fp in failed_books:
         if "kingstone.com.tw" not in (b.get("cover") or ""):
             continue
-        new_url = _kingstone_detail_cover(b)
-        if not new_url or new_url == b.get("cover"):
-            continue
-        ok, reason = _download_one(new_url, fp)
-        if ok:
-            b["cover"] = new_url
-            b["cover_file"] = cover_relpath(b["id"])
-            fallback_ok += 1
-        else:
+        cands = _kingstone_detail_candidates(b)
+        if not cands:
             if len(fail_detail) < 12:
-                fail_detail.append("detail " + b["id"][:30] + " => " + str(reason)[:100])
+                fail_detail.append("detail " + b["id"][:30] + " => no candidates")
+            continue
+        done = False
+        last_reason = ""
+        for cu in cands:
+            ok, reason = _download_one(cu, fp)
+            if ok:
+                b["cover"] = cu
+                b["cover_file"] = cover_relpath(b["id"])
+                fallback_ok += 1
+                done = True
+                break
+            last_reason = reason
+        if not done and len(fail_detail) < 12:
+            fail_detail.append("detail " + b["id"][:30] + " => tried " + str(len(cands)) + " cands, last " + str(last_reason)[:80])
     if fallback_ok:
         stats["covers_detail_fallback_ok"] = fallback_ok
         stats["covers_ok"] += fallback_ok
