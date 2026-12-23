@@ -485,7 +485,6 @@ h1 {
 }
 
 /* ---------- edge / 18+ ---------- */
-.pill-edge { background: #eef0e6; color: #56642f; }
 .pill-r18 { background: #9b1c1c; color: #ffffff; }
 .r18-mark {
   display: inline-flex; align-items: center; justify-content: center;

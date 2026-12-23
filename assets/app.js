@@ -51,9 +51,6 @@
       const titles = [s.title].concat(s.books.map((b) => b.title || ""));
       if (titles.some(isExcludedTitle)) continue;           // 性转百合 / 百破 等：完全排除
       s.adult = titles.some(isAdultTitle);                  // 18+：只在限制级专区出现
-      const lb = (overrides.labels || {})[s.key];
-      s.labels = Array.isArray(lb) ? lb : [];
-      s.edge = s.labels.indexOf("edge") >= 0 || titles.some((t) => norm(t).indexOf("鐵球與鎖鏈") >= 0 || norm(t).indexOf("铁球与锁链") >= 0);
       finalizeSeries(s);
       seriesList.push(s);
     }
@@ -216,7 +213,6 @@
   function seriesCardHtml(s) {
     const pills = '<span class="pill region-' + esc(s.region) + '">' + esc(REGION_LABELS[s.region] || s.region) + '</span>'
       + '<span class="pill status-' + esc(s.topStatus) + '">' + esc(STATUS_LABELS[s.topStatus] || s.topStatus) + (s.topStatus !== "on_sale" && s.topCount > 1 ? " " + s.topCount : "") + '</span>'
-      + (s.edge ? '<span class="pill pill-edge">GL / 边缘题材</span>' : '')
       + (s.adult ? '<span class="pill pill-r18">18+ 限制级</span>' : '');
     const pubLine = [s.authors, s.publishers[0]].filter(Boolean).join(" · ");
     return '<a class="scard" href="#s=' + encodeURIComponent(s.key) + '">'
@@ -289,7 +285,6 @@
 
     const pills = '<span class="pill region-' + esc(s.region) + '">' + esc(REGION_LABELS[s.region] || s.region) + '</span>'
       + STATUS_TABS.filter((st) => s.counts[st]).map((st) => '<span class="pill status-' + st + '">' + esc(STATUS_LABELS[st]) + ' ' + s.counts[st] + '</span>').join("")
-      + (s.edge ? '<span class="pill pill-edge">GL / 边缘题材</span>' : '')
       + (s.adult ? '<span class="pill pill-r18">18+ 限制级</span>' : '');
     const pub = s.publishers.join(" / ") + (s.imprints.length ? " · " + s.imprints.join(" / ") : "");
     const statBits = ["共 " + s.count + " 本"];
@@ -303,7 +298,6 @@
       + (s.authors ? '<p class="dmeta"><span>作者</span>' + esc(s.authors) + '</p>' : '')
       + '<p class="dmeta"><span>出版社</span>' + esc(pub) + '</p>'
       + '<p class="dmeta"><span>收录</span>' + esc(statBits.join(" · ")) + '</p>'
-      + (s.edge ? '<p class="dmeta"><span>题材</span>GL 分类下的跨界 / 边缘题材（如性别认同、酷儿议题），是否算百合见仁见智，请自行判断。</p>' : '')
       + '</div></div>';
 
     html += '<div class="vols">';
