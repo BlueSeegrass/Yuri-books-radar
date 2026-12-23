@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -80,7 +81,38 @@ def ensure_covers(store: dict, root, log=print, max_workers: int = 6) -> dict:
     if not todo:
         return stats
 
+    def _kingstone_detail_cover(book: dict):
+        """Fallback: fetch the Kingstone product page and use its og:image (prodassets CDN)."""
+        page_url = None
+        for meta in (book.get("sources") or {}).values():
+            iu = meta.get("item_url") or ""
+            if "kingstone.com.tw/basic/" in iu:
+                page_url = iu
+                break
+        if not page_url and "kingstone.com.tw/basic/" in (book.get("url") or ""):
+            page_url = book.get("url")
+        if not page_url:
+            return None
+        try:
+            headers = dict(DEFAULT_HEADERS)
+            headers["Accept"] = "text/html,application/xhtml+xml,*/*;q=0.8"
+            resp = requests.get(page_url, headers=headers, timeout=25)
+            if resp.status_code != 200:
+                return None
+            m = re.search(r'<meta[^>]+property="og:image"[^>]+content="(https://[^"]+)"', resp.text)
+            if not m:
+                m = re.search(r'(https://assets\.kingstone\.com\.tw/prodassets/[0-9a-zA-Z_]+\.jpg)', resp.text)
+            if not m:
+                return None
+            url = m.group(1) if m.groups() else m.group(0)
+            if "noimg" in url or "restricted" in url:
+                return None
+            return url
+        except Exception:
+            return None
+
     fail_detail = []
+    failed_books = []
     with ThreadPoolExecutor(max_workers=max_workers) as ex:
         futs = {}
         for b, fp in todo:
@@ -96,9 +128,31 @@ def ensure_covers(store: dict, root, log=print, max_workers: int = 6) -> dict:
                 stats["covers_ok"] += 1
             else:
                 stats["covers_failed"] += 1
+                failed_books.append((b, root / rel))
                 if len(fail_detail) < 8:
                     fail_detail.append(b["id"][:40] + " => " + str(reason)[:120])
-    if fail_detail:
+
+    # fallback for Kingstone /book/images/product/ 403s: take og:image from the product page
+    fallback_ok = 0
+    for b, fp in failed_books:
+        if "kingstone.com.tw" not in (b.get("cover") or ""):
+            continue
+        new_url = _kingstone_detail_cover(b)
+        if not new_url or new_url == b.get("cover"):
+            continue
+        ok, reason = _download_one(new_url, fp)
+        if ok:
+            b["cover"] = new_url
+            b["cover_file"] = cover_relpath(b["id"])
+            fallback_ok += 1
+        else:
+            if len(fail_detail) < 12:
+                fail_detail.append("detail " + b["id"][:30] + " => " + str(reason)[:100])
+    if fallback_ok:
+        stats["covers_detail_fallback_ok"] = fallback_ok
+        stats["covers_ok"] += fallback_ok
+        stats["covers_failed"] = max(0, stats["covers_failed"] - fallback_ok)
+    if fail_detail and stats["covers_failed"] > 0:
         stats["covers_fail_detail"] = fail_detail
-    log("covers: todo=%d ok=%d failed=%d" % (stats["covers_todo"], stats["covers_ok"], stats["covers_failed"]))
+    log("covers: todo=%d ok=%d failed=%d fallback=%d" % (stats["covers_todo"], stats["covers_ok"], stats["covers_failed"], fallback_ok))
     return stats
