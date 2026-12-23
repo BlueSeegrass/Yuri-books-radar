@@ -19,11 +19,10 @@ jobs:
           python-version: "3.12"
       - name: Install deps
         run: pip install requests beautifulsoup4
-      - name: Probe cover sources 14
+      - name: Probe cover sources 15
         run: |
           python3 - <<'PY'
           import json, re, time
-          from urllib.parse import quote_plus, urljoin
           import requests
           from bs4 import BeautifulSoup
           
@@ -58,123 +57,94 @@ jobs:
           
           out = {}
           
-          # A. Kingstone old/new image magic tests
-          A = {}
-          urls = [
-              ("old_ebook_cdn", "https://cdn.kingstone.com.tw/book/images/product/20186/2018611446085/2018611446085b.jpg"),
-              ("old_ebook_assets", "https://assets.kingstone.com.tw/book/images/product/20186/2018611446085/2018611446085b.jpg"),
-              ("old_cdn1", "https://cdn1.kingstone.com.tw/book/images/product/20185/2018561695526/2018561695526b.jpg"),
-              ("old_cdn", "https://cdn.kingstone.com.tw/book/images/product/20194/2019479345961/2019479345961b.jpg"),
-              ("new_manga5_cdn", "https://cdn.kingstone.com.tw/book/images/product/20194/2019462366423/2019462366423b.jpg"),
-              ("new_manga5_assets", "https://assets.kingstone.com.tw/book/images/product/20194/2019462366423/2019462366423b.jpg"),
-          ]
-          for tag, u in urls:
-              r = get(u)
-              e = brief(r)
-              if not isinstance(r, Exception):
-                  c = r.content
-                  e["magic"] = c[:4].hex()
-                  e["jpeg"] = c[:2] == b"\xff\xd8"
-                  if r.status_code != 200:
-                      e["body"] = c[:160].decode("utf-8", "replace")
-              A[tag] = e
-              time.sleep(0.5)
-          out["kingstone_magic"] = A
+          # 1) Kingstone list card img html
+          r = get("https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc")
+          e = brief(r)
+          if not isinstance(r, Exception) and r.status_code == 200:
+              t = r.text
+              idx = t.find("2019462366423")
+              e["card_snippet"] = " ".join(t[max(0, idx - 700): idx + 400].split())[:1100] if idx >= 0 else "prodno not found on first page"
+              e["has_prodno"] = idx >= 0
+          out["ks_list"] = e
+          time.sleep(1)
           
-          # B. Kadokawa sitemap / robots / category pages
-          B = {}
-          for tag, u in [("robots", "https://www.kadokawa.com.tw/robots.txt"), ("sitemap", "https://www.kadokawa.com.tw/sitemap.xml")]:
-              r = get(u)
-              e = brief(r)
-              if not isinstance(r, Exception):
-                  e["head"] = r.text[:400]
-                  if tag == "sitemap" and r.status_code == 200 and "安達" in r.text:
-                      e["has_adachi"] = True
-              B[tag] = e
-              time.sleep(0.5)
-          home = get("https://www.kadokawa.com.tw/")
-          cat_urls = []
-          if not isinstance(home, Exception) and home.status_code == 200:
-              soup = BeautifulSoup(home.text, "html.parser")
-              for a in soup.find_all("a", href=True):
-                  t = " ".join(a.get_text(" ", strip=True).split())
-                  h = a.get("href")
-                  if any(w in t for w in ("預購", "新書", "漫畫")) and "/categories/" in h:
-                      cat_urls.append((t[:20], h[:160]))
-              # search form / search endpoints hints
-              B["search_form_html"] = uniq(re.findall(r'<form[^>]{0,300}>', home.text), 3)
-              B["search_action_hints"] = uniq(re.findall(r'action="[^"]*search[^"]*"', home.text), 3)
-          cat_urls = list(dict.fromkeys(cat_urls))[:8]
-          B["cat_urls"] = cat_urls
-          B["cat_hits"] = {}
-          for t, h in cat_urls:
-              r = get(h)
-              e = brief(r)
-              if not isinstance(r, Exception) and r.status_code == 200 and ("安達與島村" in r.text):
-                  soup = BeautifulSoup(r.text, "html.parser")
-                  hits = []
-                  for a in soup.find_all("a", href=True):
-                      txt = " ".join(a.get_text(" ", strip=True).split())
-                      if "安達與島村" in txt:
-                          im = a.find("img")
-                          src = (im.get("src") or im.get("data-src") or "") if im else ""
-                          hits.append({"href": (a.get("href") or "")[:100], "text": txt[:80], "img": src[:150]})
-                  # dedupe
-                  seen = set(); hh = []
-                  for x in hits:
-                      k = (x["href"], x["text"])
-                      if k in seen: continue
-                      seen.add(k); hh.append(x)
-                  e["hits"] = hh[:8]
-              B["cat_hits"][t + " | " + h[-40:]] = e
-              time.sleep(1)
-          out["kadokawa"] = B
+          # 2) Kingstone product page img structure + candidate filenames
+          p = {}
+          r = get("https://www.kingstone.com.tw/basic/2019462366423/")
+          e = brief(r)
+          if not isinstance(r, Exception) and r.status_code == 200:
+              t = r.text
+              soup = BeautifulSoup(t, "html.parser")
+              tags = []
+              for im in soup.find_all("img"):
+                  s = (im.get("src") or "") + " " + (im.get("data-src") or "") + " " + (im.get("onerror") or "")
+                  if "2019462366423" in s or "prodassets" in s:
+                      tags.append(str(im)[:320])
+              e["img_tags"] = tags[:6]
+              e["jsonld_images"] = uniq(re.findall(r'"image"\s*:\s*(\[[^\]]{0,300}\]|"[^"]{0,200}")', t), 4)
+              e["occ"] = uniq(re.findall(r"[^\"' ]*2019462366423[^\"' ]*", t), 12)[:12]
+          p["page"] = e
+          cand = {}
+          base = "https://assets.kingstone.com.tw/book/images/product/20194/2019462366423/2019462366423"
+          for suf in ["b.jpg", "m.jpg", "l.jpg", "s.jpg", "-01.jpg", "-02.jpg", "_1.jpg", "o.jpg", "b-01.jpg", "m-01.jpg"]:
+              cand[suf] = brief(get(base + suf))
+          cand["cdn_b.jpg"] = brief(get("https://cdn.kingstone.com.tw/book/images/product/20194/2019462366423/2019462366423b.jpg"))
+          p["cand"] = cand
+          out["ks_product"] = p
+          time.sleep(1)
           
-          # C. Tohan preorder links
-          C = {}
-          th = get("https://www.tohan.com.tw/")
-          if not isinstance(th, Exception) and th.status_code == 200:
-              soup = BeautifulSoup(th.text, "html.parser")
-              links = []
-              for a in soup.find_all("a", href=True):
-                  t = " ".join(a.get_text(" ", strip=True).split())
-                  h = a.get("href") or ""
-                  if any(w in (t + h) for w in ("預購", "預定", "預告", "新刊", "即將")):
-                      links.append({"text": t[:40], "href": h[:120]})
-              C["pre_links"] = links[:20]
-          out["tohan"] = C
-          
-          # D. BookWalker nav + new/preorder pages
-          D = {}
-          bw = get("https://www.bookwalker.com.tw/")
-          if not isinstance(bw, Exception) and bw.status_code == 200:
-              soup = BeautifulSoup(bw.text, "html.parser")
-              links = []
-              for a in soup.find_all("a", href=True):
-                  t = " ".join(a.get_text(" ", strip=True).split())
-                  h = a.get("href") or ""
-                  if any(w in (t + h) for w in ("新書", "預購", "新刊", "新品", "新上架", "即将", "即將")) or "new" in h.lower() or "preorder" in h.lower():
-                      links.append({"text": t[:40], "href": h[:120] if h.startswith("http") else urljoin("https://www.bookwalker.com.tw/", h)[:120]})
-              seen = set(); ll = []
-              for x in links:
-                  k = x["href"]
+          # 3) Kadokawa category 安達與島村 full products
+          kd = {}
+          r = get("https://www.kadokawa.com.tw/categories/安達與島村")
+          e = brief(r)
+          if not isinstance(r, Exception) and r.status_code == 200:
+              soup = BeautifulSoup(r.text, "html.parser")
+              hits = []
+              for a in soup.find_all("a", href=re.compile(r"/products/")):
+                  txt = " ".join(a.get_text(" ", strip=True).split())
+                  if "安達與島村" in txt:
+                      im = a.find("img")
+                      src = (im.get("src") or im.get("data-src") or "") if im else ""
+                      hits.append({"href": (a.get("href") or "")[:90], "text": txt[:60], "img": src[:150]})
+              seen = set(); hh = []
+              for x in hits:
+                  k = (x["href"], x["text"], x["img"])
                   if k in seen: continue
-                  seen.add(k); ll.append(x)
-              D["links"] = ll[:20]
-              D["page_hits"] = {}
-              for x in ll[:6]:
-                  r = get(x["href"])
-                  e = brief(r)
-                  if not isinstance(r, Exception) and r.status_code == 200:
-                      hits = uniq(re.findall(r"[^<>]{0,12}(?:可愛有時|BAD GIRL|不良少女|當我們的|愛情綻放)[^<>]{0,24}", r.text), 5)
-                      e["hits"] = hits
-                      if hits:
-                          e["prods"] = uniq(re.findall(r"/product/\d+", r.text), 10)
-                  D["page_hits"][x["text"][:20] + " | " + x["href"][-30:]] = e
-                  time.sleep(1)
-          out["bookwalker"] = D
+                  seen.add(k); hh.append(x)
+              e["products"] = hh[:40]
+              e["n"] = len(hh)
+          kd["cat_adachi"] = e
+          out["kadokawa"] = kd
+          time.sleep(1)
           
-          with open("probe-out14.json", "w", encoding="utf-8") as f:
+          # 4) Tohan news list + latest new-release article
+          th = {}
+          r = get("https://www.tohan.com.tw/news.php")
+          e = brief(r)
+          if not isinstance(r, Exception) and r.status_code == 200:
+              soup = BeautifulSoup(r.text, "html.parser")
+              ls = []
+              for a in soup.find_all("a", href=True):
+                  if "news.php" in a.get("href") and "act=view" in a.get("href"):
+                      t = " ".join(a.get_text(" ", strip=True).split())[:60]
+                      ls.append({"href": a.get("href")[:60], "text": t})
+              e["news_links"] = ls[:12]
+          th["news_list"] = e
+          time.sleep(1)
+          for nid in ["533", "534", "535", "536"]:
+              r = get("https://www.tohan.com.tw/news.php?act=view&id=" + nid)
+              e = brief(r)
+              if not isinstance(r, Exception) and r.status_code == 200 and len(r.content) > 5000:
+                  soup = BeautifulSoup(r.text, "html.parser")
+                  title = soup.title.get_text(" ", strip=True)[:80] if soup.title else ""
+                  e["title"] = title
+                  e["hits"] = uniq(re.findall(r"[^<>]{0,14}(?:可愛有時|BAD GIRL|不良少女|當我們的|愛情綻放)[^<>]{0,30}", r.text), 6)
+                  e["imgs"] = uniq([im.get("src") for im in soup.find_all("img") if im.get("src") and ("data/" in im.get("src") or "upload" in im.get("src"))], 10)
+              th["news_" + nid] = e
+              time.sleep(1)
+          out["tohan"] = th
+          
+          with open("probe-out15.json", "w", encoding="utf-8") as f:
               json.dump(out, f, ensure_ascii=False, indent=2)
           print("done")
           
@@ -184,6 +154,6 @@ jobs:
           git config user.name "probe-bot"
           git config user.email "actions@users.noreply.github.com"
           git checkout -B probe-out
-          git add probe-out14.json
-          git commit -m "probe cover sources 14"
+          git add probe-out15.json
+          git commit -m "probe cover sources 15"
           git push -f origin probe-out
