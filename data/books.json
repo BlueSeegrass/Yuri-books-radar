@@ -2152,108 +2152,6 @@
       "cover": "https://assets.kingstone.com.tw/images/restricted.jpg",
       "cover_file": "assets/covers/6fc10fbe9871c8c9.jpg"
     },
-    "tw:安達與島村(3)漫畫:": {
-      "id": "tw:安達與島村(3)漫畫:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "安達與島村(3)漫畫",
-      "volume": null,
-      "edition": null,
-      "display_name": "安達與島村(3)漫畫",
-      "author": "柚原もけ",
-      "publisher": "台灣角川",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-11-05",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/11/05 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462268086/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462268086/",
-          "status_raw": "2026/11/05 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$127",
-      "cover": "https://assets.kingstone.com.tw/prodassets/51717a3519b4cf03c5941ac53af5f380ce07719130420792e8644fb620f29df7m.jpg",
-      "cover_file": "assets/covers/eb0ad7cc3ad675be.jpg"
-    },
-    "tw:安達與島村(4)漫畫:": {
-      "id": "tw:安達與島村(4)漫畫:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "安達與島村(4)漫畫",
-      "volume": null,
-      "edition": null,
-      "display_name": "安達與島村(4)漫畫",
-      "author": "柚原もけ",
-      "publisher": "台灣角川",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-11-05",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/11/05 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462268116/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462268116/",
-          "status_raw": "2026/11/05 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$127",
-      "cover": "https://assets.kingstone.com.tw/prodassets/a48fc5c0674edeecf75c92445938997e0eb3f1e07a4a8e1eed66179d756f81dem.jpg",
-      "cover_file": "assets/covers/61cfff37aa615a91.jpg"
-    },
     "tw:無法拒絕孤單女孩:4": {
       "id": "tw:無法拒絕孤單女孩:4",
       "region": "tw",
@@ -3121,57 +3019,6 @@
       "cover": "https://assets.kingstone.com.tw/prodassets/439b9_eb8b853f0b39708adcc7a3fdad6147m.jpg",
       "cover_file": "assets/covers/865eb457cee07d50.jpg"
     },
-    "tw:為什麼不能把珍珠放進炒飯裡？(1)漫畫:": {
-      "id": "tw:為什麼不能把珍珠放進炒飯裡？(1)漫畫:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "為什麼不能把珍珠放進炒飯裡？(1)漫畫",
-      "volume": null,
-      "edition": null,
-      "display_name": "為什麼不能把珍珠放進炒飯裡？(1)漫畫",
-      "author": "小富淚",
-      "publisher": "台灣角川",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-09-24",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/09/24 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462233695/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462233695/",
-          "status_raw": "2026/09/24 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$238",
-      "cover": "https://assets.kingstone.com.tw/prodassets/439b9_78407b66c76557b0ddfbf5ff045857m.jpg",
-      "cover_file": "assets/covers/41aaf3211211f843.jpg"
-    },
     "tw:鼠尾草花束:下": {
       "id": "tw:鼠尾草花束:下",
       "region": "tw",
@@ -3528,57 +3375,6 @@
       "price": "NT$127",
       "cover": "https://assets.kingstone.com.tw/prodassets/439b9_a2566f05f1eb0c954e53cc37d90eb5m.jpg",
       "cover_file": "assets/covers/7047e4d8481b3415.jpg"
-    },
-    "tw:溫熱的銀蓮花9(完):": {
-      "id": "tw:溫熱的銀蓮花9(完):",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "溫熱的銀蓮花9(完)",
-      "volume": null,
-      "edition": null,
-      "display_name": "溫熱的銀蓮花9(完)",
-      "author": "櫻木蓮",
-      "publisher": "三日月",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-08-26",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/08/26 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462211907/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462211907/",
-          "status_raw": "2026/08/26 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$161",
-      "cover": "https://assets.kingstone.com.tw/prodassets/a9fab.jpg",
-      "cover_file": "assets/covers/3faff48a349f1776.jpg"
     },
     "tw:唯有偏執美女跟蹤狂能拯救崩潰邊緣的上班族:1": {
       "id": "tw:唯有偏執美女跟蹤狂能拯救崩潰邊緣的上班族:1",
@@ -4191,57 +3987,6 @@
       "price": "NT$119",
       "cover": "https://assets.kingstone.com.tw/images/restricted.jpg",
       "cover_file": "assets/covers/cb7baadde94a171d.jpg"
-    },
-    "tw:汙穢不堪的妳最惹人憐愛(5)完:": {
-      "id": "tw:汙穢不堪的妳最惹人憐愛(5)完:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "汙穢不堪的妳最惹人憐愛(5)完",
-      "volume": null,
-      "edition": null,
-      "display_name": "汙穢不堪的妳最惹人憐愛(5)完",
-      "author": "まにお",
-      "publisher": "台灣角川",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-07-23",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/07/23 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462086864/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462086864/",
-          "status_raw": "2026/07/23 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$127",
-      "cover": "https://assets.kingstone.com.tw/images/restricted.jpg",
-      "cover_file": "assets/covers/479416ad19937c10.jpg"
     },
     "tw:#辣妹與辣妹的百合:1": {
       "id": "tw:#辣妹與辣妹的百合:1",
@@ -5161,57 +4906,6 @@
       "cover": "https://assets.kingstone.com.tw/images/restricted.jpg",
       "cover_file": "assets/covers/7a91cfa94453ef6d.jpg"
     },
-    "tw:我不會免費跟妳上床(10)完:": {
-      "id": "tw:我不會免費跟妳上床(10)完:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "我不會免費跟妳上床(10)完",
-      "volume": null,
-      "edition": null,
-      "display_name": "我不會免費跟妳上床(10)完",
-      "author": "檜原フキ",
-      "publisher": "台灣角川",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-06-18",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/06/18 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462099987/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462099987/",
-          "status_raw": "2026/06/18 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$119",
-      "cover": "https://assets.kingstone.com.tw/images/restricted.jpg",
-      "cover_file": "assets/covers/dd2e46629a4414c8.jpg"
-    },
     "tw:恰如細語般的戀歌:11": {
       "id": "tw:恰如細語般的戀歌:11",
       "region": "tw",
@@ -5721,57 +5415,6 @@
       "price": "NT$119",
       "cover": "https://assets.kingstone.com.tw/prodassets/db775_c0b2324681f30b29fe7bd2a5d943c6m.jpg",
       "cover_file": "assets/covers/1948e768c5d3ba38.jpg"
-    },
-    "tw:要怎麼做才能成為童年玩伴♀的女友!?(5)完:": {
-      "id": "tw:要怎麼做才能成為童年玩伴♀的女友!?(5)完:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "要怎麼做才能成為童年玩伴♀的女友!?(5)完",
-      "volume": null,
-      "edition": null,
-      "display_name": "要怎麼做才能成為童年玩伴♀的女友!?(5)完",
-      "author": "矢坂しゅう",
-      "publisher": "台灣角川",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-05-14",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/05/14 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462075745/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462075745/",
-          "status_raw": "2026/05/14 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$119",
-      "cover": "https://assets.kingstone.com.tw/prodassets/db775_3606ff6632765ed89ef9fc76d7bf9bm.jpg",
-      "cover_file": "assets/covers/38bddf2280d5e8e0.jpg"
     },
     "tw:汙穢不堪的妳最惹人憐愛:3": {
       "id": "tw:汙穢不堪的妳最惹人憐愛:3",
@@ -6538,57 +6181,6 @@
       "cover": "https://assets.kingstone.com.tw/prodassets/439b9_2c748c44f5064c000956fbaefdac80m.jpg",
       "cover_file": "assets/covers/b0d7dfe49ccf859d.jpg"
     },
-    "tw:與妳迎接未知的夏日(03)end:": {
-      "id": "tw:與妳迎接未知的夏日(03)end:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "與妳迎接未知的夏日(03)END",
-      "volume": null,
-      "edition": null,
-      "display_name": "與妳迎接未知的夏日(03)END",
-      "author": "きぃやん",
-      "publisher": "青文",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-04-15",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/04/15 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462041146/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462041146/",
-          "status_raw": "2026/04/15 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$126",
-      "cover": "https://assets.kingstone.com.tw/prodassets/447d4_309db60024a06759acb457301cd375m.jpg",
-      "cover_file": "assets/covers/3fda91f32c1b5538.jpg"
-    },
     "tw:明天，美食廣場見。season:2:首刷附錄版": {
       "id": "tw:明天，美食廣場見。season:2:首刷附錄版",
       "region": "tw",
@@ -6741,108 +6333,6 @@
       "price": "NT$119",
       "cover": "https://assets.kingstone.com.tw/prodassets/db775_0ed043b487c3f7f625770b68068734m.jpg",
       "cover_file": "assets/covers/332ea19df8c27b90.jpg"
-    },
-    "tw:我買下了與她的每週密會～以五千圓為藉口，共度兩人時光～(1)漫畫:": {
-      "id": "tw:我買下了與她的每週密會～以五千圓為藉口，共度兩人時光～(1)漫畫:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "我買下了與她的每週密會 ～以五千圓為藉口，共度兩人時光～(1)漫畫",
-      "volume": null,
-      "edition": null,
-      "display_name": "我買下了與她的每週密會 ～以五千圓為藉口，共度兩人時光～(1)漫畫",
-      "author": "羽田宇佐",
-      "publisher": "台灣角川",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-04-07",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/04/07 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462027584/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462027584/",
-          "status_raw": "2026/04/07 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$119",
-      "cover": "https://assets.kingstone.com.tw/prodassets/db775_7144e0442bfa034cddd84e1408ecb0m.jpg",
-      "cover_file": "assets/covers/d18fd8ff538e4e35.jpg"
-    },
-    "tw:無法向繁星許願的戀情(01)特典版:": {
-      "id": "tw:無法向繁星許願的戀情(01)特典版:",
-      "region": "tw",
-      "lang": "zh-Hant",
-      "title": "無法向繁星許願的戀情(01)特典版",
-      "volume": null,
-      "edition": null,
-      "display_name": "無法向繁星許願的戀情(01)特典版",
-      "author": "紫のあ",
-      "publisher": "青文",
-      "imprint": null,
-      "isbn": null,
-      "release_date": "2026-04-01",
-      "date_provisional": false,
-      "status": "on_sale",
-      "status_raw": "2026/04/01 出版",
-      "tags": [
-        "yuri"
-      ],
-      "yuri_reason": [
-        "金石堂 GL /百合 分類"
-      ],
-      "note": null,
-      "list_price": null,
-      "url": "https://www.kingstone.com.tw/basic/2019462025160/",
-      "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-23T17:33:57+08:00",
-      "updated_at": "2026-12-22T21:48:59+08:00",
-      "sources": {
-        "kingstone_gl": {
-          "first_seen": "2026-12-22T19:25:30+08:00",
-          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
-          "item_url": "https://www.kingstone.com.tw/basic/2019462025160/",
-          "status_raw": "2026/04/01 出版",
-          "last_seen": "2026-12-23T17:33:57+08:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-12-22T19:25:30+08:00",
-          "kind": "new",
-          "from": null,
-          "to": "on_sale",
-          "level": "digest",
-          "notified_at": "2026-12-22T19:25:30+08:00"
-        }
-      ],
-      "price": "NT$162",
-      "cover": "https://assets.kingstone.com.tw/prodassets/447d4_b1e2367b7dc7d257d1034a548e8bc7m.jpg",
-      "cover_file": "assets/covers/e342e1c25e2edf9d.jpg"
     },
     "tw:showmeyourbust:2:首刷附錄版": {
       "id": "tw:showmeyourbust:2:首刷附錄版",
@@ -8624,6 +8114,516 @@
           "to": "scheduled"
         }
       ]
+    },
+    "tw:安達與島村:3": {
+      "id": "tw:安達與島村:3",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "安達與島村",
+      "volume": "3",
+      "edition": null,
+      "display_name": "安達與島村 3",
+      "author": "柚原もけ",
+      "publisher": "台灣角川",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-11-05",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/11/05 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462268086/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462268086/",
+          "status_raw": "2026/11/05 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$127",
+      "cover": "https://assets.kingstone.com.tw/prodassets/51717a3519b4cf03c5941ac53af5f380ce07719130420792e8644fb620f29df7m.jpg",
+      "cover_file": "assets/covers/2b7705513d4bf47c.jpg"
+    },
+    "tw:安達與島村:4": {
+      "id": "tw:安達與島村:4",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "安達與島村",
+      "volume": "4",
+      "edition": null,
+      "display_name": "安達與島村 4",
+      "author": "柚原もけ",
+      "publisher": "台灣角川",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-11-05",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/11/05 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462268116/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462268116/",
+          "status_raw": "2026/11/05 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$127",
+      "cover": "https://assets.kingstone.com.tw/prodassets/a48fc5c0674edeecf75c92445938997e0eb3f1e07a4a8e1eed66179d756f81dem.jpg",
+      "cover_file": "assets/covers/1bde09ba6c48486e.jpg"
+    },
+    "tw:為什麼不能把珍珠放進炒飯裡？:1": {
+      "id": "tw:為什麼不能把珍珠放進炒飯裡？:1",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "為什麼不能把珍珠放進炒飯裡？",
+      "volume": "1",
+      "edition": null,
+      "display_name": "為什麼不能把珍珠放進炒飯裡？ 1",
+      "author": "小富淚",
+      "publisher": "台灣角川",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-09-24",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/09/24 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462233695/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462233695/",
+          "status_raw": "2026/09/24 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$238",
+      "cover": "https://assets.kingstone.com.tw/prodassets/439b9_78407b66c76557b0ddfbf5ff045857m.jpg",
+      "cover_file": "assets/covers/8be2f32f069b2a03.jpg"
+    },
+    "tw:溫熱的銀蓮花:9": {
+      "id": "tw:溫熱的銀蓮花:9",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "溫熱的銀蓮花",
+      "volume": "9",
+      "edition": null,
+      "display_name": "溫熱的銀蓮花 9",
+      "author": "櫻木蓮",
+      "publisher": "三日月",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-08-26",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/08/26 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462211907/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462211907/",
+          "status_raw": "2026/08/26 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$161",
+      "cover": "https://assets.kingstone.com.tw/prodassets/a9fab.jpg",
+      "cover_file": "assets/covers/6cdecb3dca1b581e.jpg"
+    },
+    "tw:汙穢不堪的妳最惹人憐愛:5": {
+      "id": "tw:汙穢不堪的妳最惹人憐愛:5",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "汙穢不堪的妳最惹人憐愛",
+      "volume": "5",
+      "edition": null,
+      "display_name": "汙穢不堪的妳最惹人憐愛 5",
+      "author": "まにお",
+      "publisher": "台灣角川",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-07-23",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/07/23 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462086864/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462086864/",
+          "status_raw": "2026/07/23 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$127",
+      "cover": "https://assets.kingstone.com.tw/images/restricted.jpg",
+      "cover_file": "assets/covers/5a4eb37eaf44d329.jpg"
+    },
+    "tw:我不會免費跟妳上床:10": {
+      "id": "tw:我不會免費跟妳上床:10",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "我不會免費跟妳上床",
+      "volume": "10",
+      "edition": null,
+      "display_name": "我不會免費跟妳上床 10",
+      "author": "檜原フキ",
+      "publisher": "台灣角川",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-06-18",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/06/18 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462099987/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462099987/",
+          "status_raw": "2026/06/18 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$119",
+      "cover": "https://assets.kingstone.com.tw/images/restricted.jpg",
+      "cover_file": "assets/covers/dd64d4bef6ca7825.jpg"
+    },
+    "tw:要怎麼做才能成為童年玩伴♀的女友!?:5": {
+      "id": "tw:要怎麼做才能成為童年玩伴♀的女友!?:5",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "要怎麼做才能成為童年玩伴♀的女友!?",
+      "volume": "5",
+      "edition": null,
+      "display_name": "要怎麼做才能成為童年玩伴♀的女友!? 5",
+      "author": "矢坂しゅう",
+      "publisher": "台灣角川",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-05-14",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/05/14 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462075745/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462075745/",
+          "status_raw": "2026/05/14 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$119",
+      "cover": "https://assets.kingstone.com.tw/prodassets/db775_3606ff6632765ed89ef9fc76d7bf9bm.jpg",
+      "cover_file": "assets/covers/f77c657cbd6e0dfa.jpg"
+    },
+    "tw:與妳迎接未知的夏日:3": {
+      "id": "tw:與妳迎接未知的夏日:3",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "與妳迎接未知的夏日",
+      "volume": "3",
+      "edition": null,
+      "display_name": "與妳迎接未知的夏日 3",
+      "author": "きぃやん",
+      "publisher": "青文",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-04-15",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/04/15 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462041146/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462041146/",
+          "status_raw": "2026/04/15 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$126",
+      "cover": "https://assets.kingstone.com.tw/prodassets/447d4_309db60024a06759acb457301cd375m.jpg",
+      "cover_file": "assets/covers/026ad2db87d63669.jpg"
+    },
+    "tw:我買下了與她的每週密會～以五千圓為藉口，共度兩人時光～:1": {
+      "id": "tw:我買下了與她的每週密會～以五千圓為藉口，共度兩人時光～:1",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "我買下了與她的每週密會 ～以五千圓為藉口，共度兩人時光～",
+      "volume": "1",
+      "edition": null,
+      "display_name": "我買下了與她的每週密會 ～以五千圓為藉口，共度兩人時光～ 1",
+      "author": "羽田宇佐",
+      "publisher": "台灣角川",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-04-07",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/04/07 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462027584/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462027584/",
+          "status_raw": "2026/04/07 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$119",
+      "cover": "https://assets.kingstone.com.tw/prodassets/db775_7144e0442bfa034cddd84e1408ecb0m.jpg",
+      "cover_file": "assets/covers/06b92d5da0fe36d2.jpg"
+    },
+    "tw:無法向繁星許願的戀情:1:特典版": {
+      "id": "tw:無法向繁星許願的戀情:1:特典版",
+      "region": "tw",
+      "lang": "zh-Hant",
+      "title": "無法向繁星許願的戀情",
+      "volume": "1",
+      "edition": "特典版",
+      "display_name": "無法向繁星許願的戀情 1（特典版）",
+      "author": "紫のあ",
+      "publisher": "青文",
+      "imprint": null,
+      "isbn": null,
+      "release_date": "2026-04-01",
+      "date_provisional": false,
+      "status": "on_sale",
+      "status_raw": "2026/04/01 出版",
+      "tags": [
+        "yuri"
+      ],
+      "yuri_reason": [
+        "金石堂 GL /百合 分類"
+      ],
+      "note": null,
+      "list_price": null,
+      "url": "https://www.kingstone.com.tw/basic/2019462025160/",
+      "first_seen": "2026-12-22T19:25:30+08:00",
+      "last_seen": "2026-12-23T17:33:57+08:00",
+      "updated_at": "2026-12-22T21:48:59+08:00",
+      "sources": {
+        "kingstone_gl": {
+          "first_seen": "2026-12-22T19:25:30+08:00",
+          "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
+          "item_url": "https://www.kingstone.com.tw/basic/2019462025160/",
+          "status_raw": "2026/04/01 出版",
+          "last_seen": "2026-12-23T17:33:57+08:00"
+        }
+      },
+      "events": [
+        {
+          "at": "2026-12-22T19:25:30+08:00",
+          "kind": "new",
+          "from": null,
+          "to": "on_sale",
+          "level": "digest",
+          "notified_at": "2026-12-22T19:25:30+08:00"
+        }
+      ],
+      "price": "NT$162",
+      "cover": "https://assets.kingstone.com.tw/prodassets/447d4_b1e2367b7dc7d257d1034a548e8bc7m.jpg",
+      "cover_file": "assets/covers/98ddb43c57d0e094.jpg"
     }
   },
   "runs": [
