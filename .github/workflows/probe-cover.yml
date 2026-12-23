@@ -19,11 +19,11 @@ jobs:
           python-version: "3.12"
       - name: Install deps
         run: pip install requests beautifulsoup4
-      - name: Probe cover sources 5
+      - name: Probe cover sources 6
         run: |
           python3 - <<'PY'
           import json, re, time
-          from urllib.parse import quote_plus
+          from urllib.parse import quote_plus, urljoin
           import requests
           from bs4 import BeautifulSoup
           
@@ -46,7 +46,7 @@ jobs:
                   return {"err": type(r).__name__ + ": " + str(r)[:90]}
               return {"status": r.status_code, "ct": (r.headers.get("content-type") or "")[:30], "len": len(r.content)}
           
-          def uniq(seq, n=10):
+          def uniq(seq, n=12):
               out = []
               for x in seq:
                   x = " ".join((x or "").split())
@@ -58,99 +58,85 @@ jobs:
           
           out = {}
           
-          # 1) sanmin proper search
-          sm = {}
-          for tag, q in [("adachi5", "9786264689328"), ("adachi6", "9786264689335"), ("kawaii", "4714453010818"), ("badgirl", "9786264379618"), ("love", "9786264379656")]:
-              r = get("https://www.sanmin.com.tw/search/?qu=" + quote_plus(q))
+          # ---------- TOHAN (台灣東販) ----------
+          th = {}
+          for tag, kw in [("kawaii", "可愛有時令人痛苦"), ("kawaii2", "可愛"), ("badgirl", "BAD GIRL"), ("badgirl2", "不良少女"), ("love", "當我們的愛情綻放時")]:
+              r = get("https://www.tohan.com.tw/product.php?act=search&q_type=name&keywords=" + quote_plus(kw))
               e = brief(r)
               if not isinstance(r, Exception) and r.status_code == 200:
                   soup = BeautifulSoup(r.text, "html.parser")
-                  h1 = soup.find("h1")
-                  e["h1"] = h1.get_text(" ", strip=True)[:80] if h1 else ""
-                  items = []
-                  for a in soup.find_all("a", href=re.compile(r"/product/index/\d+")):
-                      t = " ".join(a.get_text(" ", strip=True).split())[:70]
-                      if t and not any(x["text"] == t for x in items):
-                          items.append({"href": a.get("href")[:90], "text": t})
-                  e["items"] = items[:6]
-                  imgs = []
-                  for im in soup.find_all("img"):
-                      s = im.get("src") or im.get("data-src") or ""
-                      if "cdnec" in s and "product_images" in s:
-                          imgs.append({"src": s[:160], "alt": (im.get("alt") or "")[:40]})
-                  e["cover_imgs"] = imgs[:6]
-                  e["all_img_hosts"] = uniq([re.sub(r"^(https?:)?//", "", (im.get("src") or im.get("data-src") or "")).split("/")[0] for im in soup.find_all("img")], 6)
-              sm[tag] = e
+                  cards = []
+                  for a in soup.find_all("a", href=True):
+                      h = a.get("href") or ""
+                      if "product.php" in h and "act=detail" in h or ("product.php" in h and "cid=" in h and "id=" in h):
+                          t = " ".join(a.get_text(" ", strip=True).split())[:70]
+                          im = a.find("img")
+                          src = (im.get("src") or im.get("data-src") or "") if im else ""
+                          if t or src:
+                              cards.append({"href": h[:100], "text": t, "img": urljoin("https://www.tohan.com.tw/", src)[:150]})
+                  # generic: any product.php links with text
+                  if not cards:
+                      for a in soup.find_all("a", href=True):
+                          h = a.get("href") or ""
+                          if "product.php" in h:
+                              t = " ".join(a.get_text(" ", strip=True).split())[:70]
+                              im = a.find("img")
+                              src = (im.get("src") or im.get("data-src") or "") if im else ""
+                              if t or src:
+                                  cards.append({"href": h[:100], "text": t, "img": urljoin("https://www.tohan.com.tw/", src)[:150]})
+                  e["cards"] = cards[:10]
+                  e["hits"] = uniq(re.findall(r"[^<>]{0,14}(?:可愛|BAD GIRL|不良少女|當我們的愛情綻放時)[^<>]{0,30}", r.text), 6)
+                  e["imgs"] = uniq(re.findall(r"https?://[a-z0-9.-]*tohan[^\"' <>]+\.(?:jpg|jpeg|png|webp)", r.text), 8)
+              th[tag] = e
               time.sleep(1)
-          out["sanmin"] = sm
+          out["tohan_search"] = th
           
-          # 2) kadokawa discovery
+          # ---------- KADOKAWA (Shopline) ----------
           kd = {}
-          home = get("https://www.kadokawa.com.tw/")
-          e = brief(home)
-          if not isinstance(home, Exception) and home.status_code == 200:
-              soup = BeautifulSoup(home.text, "html.parser")
-              e["forms"] = [{"action": f.get("action"), "method": f.get("method"), "inputs": [(i.get("name"), i.get("type")) for i in f.find_all("input")][:5]} for f in soup.find_all("form")][:6]
-              navs = []
-              for a in soup.find_all("a", href=True):
-                  t = " ".join(a.get_text(" ", strip=True).split())[:30]
-                  h = a.get("href")
-                  if t and any(w in t for w in ("書", "預定", "預購", "新品", "新書", "漫畫", "輕小說")):
-                      navs.append(t + " => " + h[:90])
-              e["navs"] = uniq(navs, 18)
-              e["search_links"] = uniq([a.get("href") for a in soup.find_all("a", href=True) if "search" in (a.get("href") or "").lower()], 8)
-              e["img_hosts"] = uniq([re.sub(r"^(https?:)?//", "", (im.get("src") or im.get("data-src") or "")).split("/")[0] for im in soup.find_all("img") if (im.get("src") or im.get("data-src"))][:40], 8)
-          kd["home"] = e
-          time.sleep(1)
-          kd["searches"] = {}
           for tag, url in [
-              ("q", "https://www.kadokawa.com.tw/search?q=" + quote_plus("安達與島村")),
-              ("keyword", "https://www.kadokawa.com.tw/search?keyword=" + quote_plus("安達與島村")),
-              ("books", "https://www.kadokawa.com.tw/books?q=" + quote_plus("安達與島村")),
+              ("cat_adachi", "https://www.kadokawa.com.tw/categories/安達與島村"),
+              ("search_type", "https://www.kadokawa.com.tw/search?q=" + quote_plus("安達與島村") + "&type=product"),
+              ("search_path", "https://www.kadokawa.com.tw/search/" + quote_plus("安達與島村")),
           ]:
               r = get(url)
-              ee = brief(r)
+              e = brief(r)
               if not isinstance(r, Exception) and r.status_code == 200:
-                  ee["imgs"] = uniq(re.findall(r"https?://[a-z0-9.-]+/[^\"' <>]+\.(?:jpg|jpeg|png|webp)", r.text), 8)
-                  ee["hits"] = uniq(re.findall(r"[^<>]{0,20}安達與島村[^<>]{0,30}", r.text), 4)
-              kd["searches"][tag] = ee
+                  soup = BeautifulSoup(r.text, "html.parser")
+                  e["title"] = (soup.title.get_text(" ", strip=True)[:60] if soup.title else "")
+                  hits = []
+                  for m in re.finditer(r"安達與島村[^<>\"']{0,20}", r.text):
+                      s = " ".join(m.group(0).split())[:40]
+                      if s not in hits:
+                          hits.append(s)
+                  e["hits"] = hits[:10]
+                  prods = []
+                  for a in soup.find_all("a", href=re.compile(r"/products/")):
+                      t = " ".join(a.get_text(" ", strip=True).split())[:60]
+                      im = a.find("img")
+                      src = (im.get("src") or im.get("data-src") or "") if im else ""
+                      if t or src:
+                          prods.append({"href": a.get("href")[:80], "text": t, "img": src[:140]})
+                  # dedupe by href+img
+                  seen = set(); uniq_prods = []
+                  for p in prods:
+                      k = (p["href"], p["img"])
+                      if k in seen: continue
+                      seen.add(k); uniq_prods.append(p)
+                  e["prods"] = uniq_prods[:12]
+                  e["imgs"] = uniq(re.findall(r"https://shoplineimg\.com/[^\"' <>]+", r.text), 8)
+              kd[tag] = e
               time.sleep(1)
           out["kadokawa"] = kd
           
-          # 3) tohan discovery
-          th = {}
-          home = get("https://www.tohan.com.tw/")
-          e = brief(home)
-          if not isinstance(home, Exception) and home.status_code == 200:
-              soup = BeautifulSoup(home.text, "html.parser")
-              e["forms"] = [{"action": f.get("action"), "method": f.get("method"), "inputs": [(i.get("name"), i.get("type")) for i in f.find_all("input")][:5]} for f in soup.find_all("form")][:6]
-              navs = []
-              for a in soup.find_all("a", href=True):
-                  t = " ".join(a.get_text(" ", strip=True).split())[:30]
-                  h = a.get("href")
-                  if t and any(w in t for w in ("書", "預定", "預購", "新品", "新書", "漫畫", "輕小說", "BL", "GL")):
-                      navs.append(t + " => " + h[:90])
-              e["navs"] = uniq(navs, 18)
-              e["search_links"] = uniq([a.get("href") for a in soup.find_all("a", href=True) if "search" in (a.get("href") or "").lower()], 8)
-              e["img_hosts"] = uniq([re.sub(r"^(https?:)?//", "", (im.get("src") or im.get("data-src") or "")).split("/")[0] for im in soup.find_all("img") if (im.get("src") or im.get("data-src"))][:40], 8)
-          th["home"] = e
-          time.sleep(1)
-          th["searches"] = {}
-          for tag, url in [
-              ("q", "https://www.tohan.com.tw/search?q=" + quote_plus("可愛有時令人痛苦")),
-              ("keyword", "https://www.tohan.com.tw/search?keyword=" + quote_plus("可愛有時令人痛苦")),
-              ("search_php", "https://www.tohan.com.tw/search.php?keyword=" + quote_plus("可愛有時令人痛苦")),
+          # ---------- image download tests ----------
+          tests = {}
+          for u in [
+              "https://shoplineimg.com/655b0f3c9b81d900188b35f1/6b294707ade3421eedac31e7/540x.webp",
           ]:
-              r = get(url)
-              ee = brief(r)
-              if not isinstance(r, Exception) and r.status_code == 200:
-                  ee["imgs"] = uniq(re.findall(r"https?://[a-z0-9.-]+/[^\"' <>]+\.(?:jpg|jpeg|png|webp)", r.text), 8)
-                  ee["hits"] = uniq(re.findall(r"[^<>]{0,20}可愛[^<>]{0,30}", r.text), 4)
-              th["searches"][tag] = ee
-              time.sleep(1)
-          out["tohan"] = th
+              tests[u] = brief(get(u))
+          out["img_tests"] = tests
           
-          with open("probe-out5.json", "w", encoding="utf-8") as f:
+          with open("probe-out6.json", "w", encoding="utf-8") as f:
               json.dump(out, f, ensure_ascii=False, indent=2)
           print("done")
           
@@ -160,6 +146,6 @@ jobs:
           git config user.name "probe-bot"
           git config user.email "actions@users.noreply.github.com"
           git checkout -B probe-out
-          git add probe-out5.json
-          git commit -m "probe cover sources 5"
+          git add probe-out6.json
+          git commit -m "probe cover sources 6"
           git push -f origin probe-out
