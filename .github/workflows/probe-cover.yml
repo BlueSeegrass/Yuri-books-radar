@@ -1,0 +1,155 @@
+name: probe-cover
+on:
+  push:
+    paths:
+      - ".github/workflows/probe-cover.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install requests beautifulsoup4
+      - name: Probe cover sources
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from urllib.parse import quote, quote_plus
+          import requests
+          from bs4 import BeautifulSoup
+
+          UA = {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+              "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+          }
+          BOOKS = [
+              ("安達與島村 5", "https://www.kingstone.com.tw/basic/2019462366423/", "2019462366423"),
+              ("安達與島村 6", "https://www.kingstone.com.tw/basic/2019462366553/", "2019462366553"),
+              ("「可愛」有時令人痛苦。1 首刷限定版", "https://www.kingstone.com.tw/basic/2019462389743/", "2019462389743"),
+              ("BAD GIRL不良少女 3", "https://www.kingstone.com.tw/basic/2019462390602/", "2019462390602"),
+              ("當我們的愛情綻放時 全", "https://www.kingstone.com.tw/basic/2019462391074/", "2019462391074"),
+          ]
+
+          def get(url, headers=None, timeout=14, **kw):
+              try:
+                  return requests.get(url, headers={**UA, **(headers or {})}, timeout=timeout, **kw)
+              except Exception as e:
+                  return e
+
+          def brief(r):
+              if isinstance(r, Exception):
+                  return {"err": type(r).__name__ + ": " + str(r)[:100]}
+              return {"status": r.status_code, "ct": (r.headers.get("content-type") or "")[:40], "len": len(r.content)}
+
+          out = {"books": []}
+
+          for label, page_url, prodno in BOOKS:
+              rec = {"label": label, "prodno": prodno, "page_url": page_url}
+              rp = get(page_url)
+              rec["page"] = brief(rp)
+              html = rp.text if not isinstance(rp, Exception) else ""
+              isbns = []
+              if html:
+                  for pat in [r'ISBN[：:]\s*([0-9\-]{13,20})', r'"isbn"\s*:\s*"([0-9\-]{13,20})"', r'條碼[：:]\s*([0-9]{13})']:
+                      for m in re.finditer(pat, html):
+                          d = re.sub(r'\D', '', m.group(1))
+                          if len(d) == 13 and d not in isbns:
+                              isbns.append(d)
+                  for m in re.finditer(r'97[89](?:-?\d){10}', html):
+                      d = re.sub(r'\D', '', m.group(0))
+                      if len(d) == 13 and d not in isbns:
+                          isbns.append(d)
+              rec["isbn13"] = isbns[:3]
+              if html:
+                  soup = BeautifulSoup(html, "html.parser")
+                  og = soup.find("meta", property="og:image")
+                  rec["og"] = (og.get("content") if og else None)
+                  imgs = []
+                  for im in soup.find_all("img"):
+                      s = im.get("src") or im.get("data-src") or ""
+                      if s and ("/product/" in s or "prodassets" in s or "product_img" in s):
+                          imgs.append(s)
+                  rec["imgs"] = list(dict.fromkeys(imgs))[:10]
+
+              # 1) Kingstone host variants
+              ktests = {}
+              cands = {
+                  "assets_m": f"https://assets.kingstone.com.tw/book/images/product/20194/{prodno}/{prodno}m.jpg",
+                  "www_m": f"https://www.kingstone.com.tw/book/images/product/20194/{prodno}/{prodno}m.jpg",
+                  "assets_big": f"https://assets.kingstone.com.tw/book/images/product/20194/{prodno}/{prodno}.jpg",
+                  "assets_m_ref": None,
+              }
+              for tag, u in cands.items():
+                  if u is None:
+                      ktests[tag] = brief(get(f"https://assets.kingstone.com.tw/book/images/product/20194/{prodno}/{prodno}m.jpg", headers={"Referer": page_url}))
+                  else:
+                      ktests[tag] = brief(get(u))
+              # proxy attempts (different egress)
+              img = f"https://assets.kingstone.com.tw/book/images/product/20194/{prodno}/{prodno}m.jpg"
+              ktests["allorigins"] = brief(get("https://api.allorigins.win/raw?url=" + quote(img, safe="")))
+              ktests["codetabs"] = brief(get("https://api.codetabs.com/v1/proxy?quest=" + quote(img, safe="")))
+              ktests["wsrv_full"] = brief(get("https://wsrv.nl/?url=" + quote(img, safe="") + "&w=500&output=jpg"))
+              rec["kingstone_tests"] = ktests
+
+              # 2) External sources by ISBN
+              ext = {}
+              for isbn in rec["isbn13"][:1]:
+                  ext["google_content"] = brief(get(f"https://books.google.com/books/content?vid=ISBN{isbn}&printsec=frontcover&img=1&zoom=1"))
+                  gb = get(f"https://www.googleapis.com/books/v1/volumes?q=isbn:{isbn}")
+                  ext["google_api"] = brief(gb)
+                  if not isinstance(gb, Exception) and gb.status_code == 200:
+                      try:
+                          items = gb.json().get("items") or []
+                          ext["google_api_item"] = {k: items[0]["volumeInfo"].get(k) for k in ("title", "imageLinks", "publishedDate")} if items else None
+                      except Exception as e:
+                          ext["google_api_item"] = str(e)[:80]
+                  bc = get(f"https://search.books.com.tw/search/query/key/{isbn}/cat/all")
+                  bce = brief(bc)
+                  if not isinstance(bc, Exception) and bc.status_code == 200:
+                      s = BeautifulSoup(bc.text, "html.parser")
+                      bce["links"] = list(dict.fromkeys(a.get("href") for a in s.select("a[href*='/products/']")))[:3]
+                      bce["imgs"] = list(dict.fromkeys((im.get("src") or im.get("data-src") or "") for im in s.find_all("img") if "book.com.tw" in (im.get("src") or im.get("data-src") or "")))[:4]
+                      bce["title_hits"] = [h.get_text(" ", strip=True)[:60] for h in s.select("h4, .prod_name, .title")][:4]
+                  ext["books_search"] = bce
+                  rm = get(f"https://readmoo.com/search/sale?q={isbn}")
+                  rme = brief(rm)
+                  if not isinstance(rm, Exception) and rm.status_code == 200:
+                      rme["imgs"] = list(dict.fromkeys(re.findall(r'https://images\.readmoo\.com/[^"\']+', rm.text)))[:4]
+                  ext["readmoo"] = rme
+                  kb = get(f"https://www.kobo.com/tw/zh/search?query={isbn}")
+                  kbe = brief(kb)
+                  if not isinstance(kb, Exception) and kb.status_code == 200:
+                      kbe["imgs"] = list(dict.fromkeys(re.findall(r'https://images\.kobobooks\.com/[^"\']+', kb.text)))[:4]
+                  ext["kobo"] = kbe
+              # books.com.tw by title if no isbn
+              if not rec["isbn13"]:
+                  key = quote_plus(label.split(" ")[0])
+                  bc = get(f"https://search.books.com.tw/search/query/key/{key}/cat/all")
+                  bce = brief(bc)
+                  if not isinstance(bc, Exception) and bc.status_code == 200:
+                      bce["imgs"] = list(dict.fromkeys((im.get("src") or "") for im in BeautifulSoup(bc.text, "html.parser").find_all("img") if "book.com.tw" in (im.get("src") or "")))[:4]
+                  ext["books_search_title"] = bce
+              rec["external"] = ext
+              out["books"].append(rec)
+
+          with open("probe-out.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=2)
+          print(json.dumps(out, ensure_ascii=False)[:1500])
+          PY
+      - name: Publish result
+        run: |
+          git config user.name "probe-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -B probe-out
+          git add probe-out.json
+          git commit -m "probe cover sources"
+          git push -f origin probe-out
