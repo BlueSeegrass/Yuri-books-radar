@@ -23,7 +23,7 @@
 
 - 来源：東立 預定出書（百合姬系列）、金石堂 GL /百合 分类、一迅社 百合姫 官网新刊告知、楽天ブックス 百合姫コミックス 预约
 - 每本书抓取：标题 / 卷 / 版本 / 作者 / 出版社 / 出版日 / 状态 / 价格 / 封面 / 来源链接；新书自动去重合并、记录状态与改期
-- 封面：下载后压缩成 260px 宽 JPEG 缓存到 assets/covers/；金石堂封面直连被 403 时依次尝试带 Referer 与 wsrv.nl 图片代理，都失败就留空（网站显示文字占位），不再抓商品页候选图（避免误用全站促销图）
+- 封面：下载后压缩成 260px 宽 JPEG 缓存到 assets/covers/；金石堂封面下载失败时再带 Referer 重试一次，仍失败就留空（网站显示文字占位，下次运行自动重试；预购新刊封面未上传时就是这种情况），不再抓商品页候选图（避免误用全站促销图）
 - 开关在 config.json；定时在 .github/workflows/radar.yml（每 2 小时一次，改 radar/** 或 config.json 也会跑）
 - 本地跑：pip install -r requirements.txt && python -m radar run（需要能连上这些站）；python -m radar status 看统计
 - 本地看网站：在仓库根目录 python3 -m http.server 8765，然后打开 http://127.0.0.1:8765/

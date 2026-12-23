@@ -12,11 +12,8 @@ from __future__ import annotations
 
 import hashlib
 import io
-import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import quote
-
 import requests
 from PIL import Image
 
@@ -25,7 +22,6 @@ from .sources.base import DEFAULT_HEADERS
 COVER_DIR = "assets/covers"
 TARGET_WIDTH = 260
 JPEG_QUALITY = 80
-PROXY_PREFIX = "https://images.weserv.nl/?url="
 
 
 def cover_relpath(book_id: str) -> str:
@@ -33,16 +29,10 @@ def cover_relpath(book_id: str) -> str:
     return COVER_DIR + "/" + h + ".jpg"
 
 
-def _proxied(url: str) -> str:
-    bare = re.sub(r"^https?://", "", url)
-    return PROXY_PREFIX + quote(bare, safe="/:") + "&w=500&output=jpg"
-
-
 def _attempts(url: str):
     out = [(url, {}, "plain")]
     if "kingstone.com.tw" in url:
         out.append((url, {"Referer": "https://www.kingstone.com.tw/"}, "referer"))
-        out.append((_proxied(url), {}, "wsrv"))
     return out
 
 
