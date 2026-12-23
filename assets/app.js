@@ -36,14 +36,48 @@
   function isExcludedTitle(t) { return hitList(t, overrides.exclude_keywords, overrides.exclude_titles); }
   function isAdultTitle(t) { return hitList(t, overrides.adult_keywords, overrides.adult_titles); }
 
+  // 通路（如金石堂）把「1-3 套書」当成独立商品、标题里带套书范围；归并回主系列里显示
+  function boxSetInfo(title) {
+    const t = String(title || "").trim();
+    if (t.indexOf("套書") < 0 && t.indexOf("套书") < 0) return null;
+    const m = t.match(/^(.+?)\s*[（(【\[]?\s*(\d+)\s*[-~～－—]\s*(\d+)\s*[)）】\]]?\s*(?:套書|套书)/);
+    if (m && m[1].trim()) return { base: m[1].trim(), label: m[2] + "-" + m[3] + " 套書" };
+    const m2 = t.match(/^(.+?)\s*[（(【\[]?\s*(?:套書|套书)/);
+    if (m2 && m2[1].trim()) return { base: m2[1].trim(), label: "套書" };
+    return null;
+  }
+
   /* ---------------- data -> series ---------------- */
 
   function buildSeries() {
     const map = new Map();
+    const boxBooks = [];
     for (const b of books) {
+      const box = boxSetInfo(b.title);
+      if (box) {
+        b._boxLabel = box.label;
+        boxBooks.push([b, box]);
+        continue;
+      }
+      if (b._boxLabel) delete b._boxLabel;
       const key = (b.region || "") + "|" + norm(b.title || "");
       let s = map.get(key);
       if (!s) { s = { key: key, region: b.region || "", title: b.title || "", books: [] }; map.set(key, s); }
+      s.books.push(b);
+    }
+    const compact = (t) => norm(t).replace(/\s+/g, "");
+    for (const pair of boxBooks) {
+      const b = pair[0], box = pair[1];
+      const region = b.region || "";
+      const key = region + "|" + norm(box.base);
+      let s = map.get(key);
+      if (!s) {
+        const cb = compact(box.base);
+        for (const cand of map.values()) {
+          if (cand.region === region && compact(cand.title) === cb) { s = cand; break; }
+        }
+      }
+      if (!s) { s = { key: key, region: region, title: box.base, books: [] }; map.set(key, s); }
       s.books.push(b);
     }
     seriesList = [];
@@ -277,7 +311,7 @@
   function renderDetail(s) {
     const groups = new Map();
     for (const b of s.books) {
-      const v = (b.volume == null ? "" : String(b.volume));
+      const v = b._boxLabel ? "套書" : (b.volume == null ? "" : String(b.volume));
       if (!groups.has(v)) groups.set(v, []);
       groups.get(v).push(b);
     }
@@ -320,7 +354,7 @@
         else meta.push('<span class="ed-date none">出版日未定</span>');
         if (price) meta.push('<span class="ed-price">' + esc(price) + '</span>');
         html += '<li class="ed">'
-          + '<div class="ed-main"><div class="ed-top"><span class="ed-name">' + esc(b.edition || "普通版") + '</span>'
+          + '<div class="ed-main"><div class="ed-top"><span class="ed-name">' + esc(b._boxLabel || b.edition || "普通版") + '</span>'
           + '<span class="pill status-' + esc(st) + '">' + esc(STATUS_LABELS[st] || st) + '</span></div>'
           + '<div class="ed-sub">' + meta.join('<span class="dot">·</span>') + '</div></div>'
           + (b.url ? '<a class="src" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer">' + esc(sourceLabel(b.url)) + '</a>' : '')
