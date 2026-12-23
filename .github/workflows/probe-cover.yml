@@ -19,11 +19,11 @@ jobs:
           python-version: "3.12"
       - name: Install deps
         run: pip install requests beautifulsoup4
-      - name: Probe cover sources 2
+      - name: Probe cover sources 3
         run: |
           python3 - <<'PY'
           import json, re
-          from urllib.parse import quote, quote_plus
+          from urllib.parse import quote_plus
           import requests
           from bs4 import BeautifulSoup
           
@@ -34,7 +34,7 @@ jobs:
           BOOKS = [
               ("安達與島村 5", "9786264689328", "安達與島村 5", "2019462366423", "2019462366423b.jpg"),
               ("安達與島村 6", "9786264689335", "安達與島村 6", "2019462366553", "2019462366553b.jpg"),
-              ("可愛有時令人痛苦 1 首刷限定版", "4714453010818", "可愛有時令人痛苦 1", "2019462389743", "2019462389743b.jpg"),
+              ("可愛有時令人痛苦 1 首刷限定版", "4714453010818", "可愛有時令人痛苦", "2019462389743", "2019462389743b.jpg"),
               ("BAD GIRL不良少女 3", "9786264379618", "BAD GIRL不良少女 3", "2019462390602", "2019462390602b.jpg"),
               ("當我們的愛情綻放時 全", "9786264379656", "當我們的愛情綻放時", "2019462391074", "2019462391074b.jpg"),
           ]
@@ -48,12 +48,12 @@ jobs:
           def brief(r):
               if isinstance(r, Exception):
                   return {"err": type(r).__name__ + ": " + str(r)[:90]}
-              ct = (r.headers.get("content-type") or "")[:35]
-              return {"status": r.status_code, "ct": ct, "len": len(r.content)}
+              return {"status": r.status_code, "ct": (r.headers.get("content-type") or "")[:30], "len": len(r.content)}
           
-          def uniq(seq, n=5):
+          def uniq(seq, n=10):
               out = []
               for x in seq:
+                  x = (x or "").strip()
                   if x and x not in out:
                       out.append(x)
                   if len(out) >= n:
@@ -63,91 +63,64 @@ jobs:
           out = {"books": []}
           for label, isbn, title, prodno, coverb in BOOKS:
               rec = {"label": label, "isbn": isbn, "prodno": prodno}
-              img = "https://assets.kingstone.com.tw/book/images/product/20194/" + prodno + "/" + coverb
-              # 1) proxies / alternate fetchers for kingstone image
-              img_tests = {}
-              img_tests["translate_goog"] = brief(get("https://assets-kingstone-com-tw.translate.goog/book/images/product/20194/" + prodno + "/" + coverb + "?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=zh-CN"))
-              img_tests["ddg"] = brief(get("https://external-content.duckduckgo.com/iu/?u=" + quote(img, safe="") + "&f=1&nofb=1"))
-              img_tests["googleusercontent"] = brief(get("https://images1-focus-opensocial.googleusercontent.com/gadgets/proxy?container=focus&url=" + quote(img, safe="")))
-              img_tests["statically"] = brief(get("https://cdn.statically.io/img/assets.kingstone.com.tw/book/images/product/20194/" + prodno + "/" + coverb))
-              img_tests["wsrv2"] = brief(get("https://images.weserv.nl/?url=" + quote(img, safe="") + "&w=500"))
-              rec["img_proxies"] = img_tests
+              # 1) kingstone other hosts
+              ht = {}
+              for host in ["static.kingstone.com.tw", "partner.kingstone.com.tw"]:
+                  for variant in [coverb, coverb.replace("b.jpg", "m.jpg")]:
+                      u = "https://" + host + "/book/images/product/20194/" + prodno + "/" + variant
+                      ht[host + "/" + variant] = brief(get(u))
+              rec["ks_hosts"] = ht
           
-              # 2) kingstone page hosts
-              rp = get("https://www.kingstone.com.tw/basic/" + prodno + "/")
-              hosts = []
-              if not isinstance(rp, Exception) and rp.status_code == 200:
-                  hosts = uniq(re.findall(r"https?://([a-z0-9.-]+\.kingstone\.com\.tw)", rp.text), 12)
-              rec["page_hosts"] = hosts
+              # 2) sanmin
+              for tag, key in [("sanmin_isbn", isbn), ("sanmin_title", title)]:
+                  r = get("https://www.sanmin.com.tw/search/index/?ct=&qu=" + quote_plus(key))
+                  e = brief(r)
+                  if not isinstance(r, Exception) and r.status_code == 200:
+                      soup = BeautifulSoup(r.text, "html.parser")
+                      links = []
+                      for a in soup.find_all("a", href=True):
+                          h = a.get("href")
+                          if "product" in h.lower() or "Product" in h:
+                              t = " ".join(a.get_text(" ", strip=True).split())[:70]
+                              links.append({"href": h[:120], "text": t})
+                      e["links"] = links[:8]
+                      imgs = []
+                      for im in soup.find_all("img"):
+                          s = im.get("src") or im.get("data-src") or ""
+                          if "cdnec" in s or "product_images" in s or "sanmin" in s:
+                              imgs.append({"src": s[:160], "alt": (im.get("alt") or "")[:50]})
+                      e["imgs"] = imgs[:10]
+                      h1 = soup.find("h1")
+                      e["h1"] = h1.get_text(" ", strip=True)[:80] if h1 else ""
+                  rec[tag] = e
           
-              # 3) Google Books metadata (no API key)
-              va = get("https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN:" + isbn + "&callback=cb")
-              vae = brief(va)
-              if not isinstance(va, Exception) and va.status_code == 200:
-                  vae["body"] = va.text[:400]
-              rec["gb_viewapi"] = vae
-          
-              # 4) Google Play Books search
-              gp = get("https://play.google.com/store/search?q=" + isbn + "&c=books&hl=zh_TW&gl=TW")
-              gpe = brief(gp)
-              if not isinstance(gp, Exception) and gp.status_code == 200:
-                  txt = gp.text.replace("\\u0026", "&").replace("&amp;", "&")
-                  gpe["covers"] = uniq(re.findall(r"books\.google\.com/books/content\?id=[A-Za-z0-9_-]+[^\"\\\\]*", txt), 3)
-                  gpe["play_imgs"] = uniq(re.findall(r"https://play-lh\.googleusercontent\.com/[A-Za-z0-9_-]+", txt), 2)
-                  gpe["ebook_ids"] = uniq(re.findall(r"/store/books/details\?id=([A-Za-z0-9_-]+)", txt), 3)
-              rec["gplay_isbn"] = gpe
-          
-              gp2 = get("https://play.google.com/store/search?q=" + quote_plus(title) + "&c=books&hl=zh_TW&gl=TW")
-              gp2e = brief(gp2)
-              if not isinstance(gp2, Exception) and gp2.status_code == 200:
-                  txt = gp2.text.replace("\\u0026", "&").replace("&amp;", "&")
-                  gp2e["covers"] = uniq(re.findall(r"books\.google\.com/books/content\?id=[A-Za-z0-9_-]+[^\"\\\\]*", txt), 3)
-                  gp2e["ebook_ids"] = uniq(re.findall(r"/store/books/details\?id=([A-Za-z0-9_-]+)", txt), 3)
-              rec["gplay_title"] = gp2e
-          
-              # 5) Amazon JP search by ISBN
-              am = get("https://www.amazon.co.jp/s?k=" + isbn)
-              ame = brief(am)
-              if not isinstance(am, Exception) and am.status_code == 200:
-                  ame["covers"] = uniq(re.findall(r"https://m\.media-amazon\.com/images/I/[A-Za-z0-9+_.-]+\.jpg", am.text), 4)
-                  ame["titles"] = uniq(re.findall(r'<span class="a-size-base-plus[^>]*>([^<]{4,80})</span>', am.text), 2)
-              rec["amazon_jp"] = ame
-          
-              # 6) Korean/TW ebook stores
-              for key, url in [
-                  ("bookwalker", "https://www.bookwalker.com.tw/search?w=" + isbn),
-                  ("pubu", "https://www.pubu.com.tw/search?q=" + isbn),
-                  ("hyread", "https://ebook.hyread.com.tw/searchList.jsp?searchField=all&searchInput=" + isbn),
-                  ("sanmin", "https://www.sanmin.com.tw/search/index/?ct=&qu=" + isbn),
-                  ("eslite", "https://www.eslite.com/Search_BW.aspx?query=" + isbn),
-              ]:
-                  rr = get(url)
-                  ee = brief(rr)
-                  if not isinstance(rr, Exception) and rr.status_code == 200:
-                      t = rr.text
-                      hosts_imgs = re.findall(r"https?://[a-z0-9.-]+/[^\"' <>]+\.(?:jpg|jpeg|png|webp)", t)
-                      keep = [u for u in hosts_imgs if any(w in u for w in ("bookwalker", "pubu", "hyread", "sanmin", "eslite", "cdn", "img", "image", "cover"))]
-                      ee["imgs"] = uniq(keep, 5)
-                  rec["ext_" + key] = ee
-          
-              # 7) books.com.tw mobile + with full browser headers
-              bh = {"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Referer": "https://www.books.com.tw/", "Upgrade-Insecure-Requests": "1"}
-              for key, url in [
-                  ("books_m", "https://m.books.com.tw/search/query/key/" + isbn),
-                  ("books_pc", "https://www.books.com.tw/search/query/key/" + isbn + "/cat/all"),
-              ]:
-                  rr = get(url, headers=bh)
-                  ee = brief(rr)
-                  if not isinstance(rr, Exception) and rr.status_code == 200:
-                      ee["imgs"] = uniq(re.findall(r"https?://[a-z0-9.-]*book\.com\.tw/[^\"' <>]+\.(?:jpg|jpeg|png)", rr.text), 4)
-                      ee["links"] = uniq(re.findall(r"/products/[0-9]+", rr.text), 3)
-                  rec["ext_" + key] = ee
-          
+              # 3) bookwalker
+              for tag, key in [("bw_isbn", isbn), ("bw_title", title)]:
+                  r = get("https://www.bookwalker.com.tw/search?w=" + quote_plus(key))
+                  e = brief(r)
+                  if not isinstance(r, Exception) and r.status_code == 200 and len(r.content) > 1000:
+                      soup = BeautifulSoup(r.text, "html.parser")
+                      links = []
+                      for a in soup.find_all("a", href=True):
+                          if "/product/" in a.get("href"):
+                              t = " ".join(a.get_text(" ", strip=True).split())[:70]
+                              links.append({"href": a.get("href")[:80], "text": t})
+                      e["links"] = links[:8]
+                      e["imgs"] = uniq(re.findall(r"https://taiwan-image\.bookwalker\.com\.tw/product/\d+/[A-Za-z0-9_]+\.(?:jpg|jpeg|png|webp)", r.text), 8)
+                  rec[tag] = e
               out["books"].append(rec)
           
-          with open("probe-out2.json", "w", encoding="utf-8") as f:
+          # 4) test image downloads of discovered hosts
+          tests = {}
+          for u in [
+              "https://taiwan-image.bookwalker.com.tw/product/314259/314259_2.jpg",
+          ]:
+              tests[u] = brief(get(u))
+          out["img_tests"] = tests
+          
+          with open("probe-out3.json", "w", encoding="utf-8") as f:
               json.dump(out, f, ensure_ascii=False, indent=2)
-          print("done", len(out["books"]))
+          print("done")
           
           PY
       - name: Publish result
@@ -155,6 +128,6 @@ jobs:
           git config user.name "probe-bot"
           git config user.email "actions@users.noreply.github.com"
           git checkout -B probe-out
-          git add probe-out2.json
-          git commit -m "probe cover sources 2"
+          git add probe-out3.json
+          git commit -m "probe cover sources 3"
           git push -f origin probe-out
