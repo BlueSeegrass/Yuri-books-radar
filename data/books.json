@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:47:31+08:00",
+  "updated_at": "2026-12-26T20:55:50+08:00",
   "books": {
     "tw:上伊那牡丹，醉姿如百合:4": {
       "id": "tw:上伊那牡丹，醉姿如百合:4",
@@ -29,22 +29,22 @@
       "list_price": "NT$150",
       "url": "https://www.tongli.com.tw/Search1.aspx?Page=1",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
-      "updated_at": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
+      "updated_at": "2026-12-26T20:55:49+08:00",
       "sources": {
         "tongli_yotei": {
           "first_seen": "2026-12-22T19:25:30+08:00",
           "url": "https://www.tongli.com.tw/Search1.aspx?Page=1",
           "item_url": "https://www.tongli.com.tw/Search1.aspx?Page=1",
           "status_raw": "東立預定出書表（未標出版日）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         },
         "kingstone_gl": {
           "first_seen": "2026-12-22T19:25:30+08:00",
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462334798/",
           "status_raw": "2026/12/28 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -93,7 +93,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462373124/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -101,7 +101,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462373124/",
           "status_raw": "2027/01/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -144,7 +144,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462373254/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -152,7 +152,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462373254/",
           "status_raw": "2027/01/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -196,22 +196,22 @@
       "list_price": "NT$160",
       "url": "https://www.kingstone.com.tw/basic/2019462377962/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
-      "updated_at": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
+      "updated_at": "2026-12-26T20:55:49+08:00",
       "sources": {
         "kingstone_gl": {
           "first_seen": "2026-12-22T19:25:30+08:00",
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462377962/",
           "status_raw": "2027/01/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         },
         "tongli_yotei": {
           "first_seen": "2026-12-24T01:14:49+08:00",
           "url": "https://www.tongli.com.tw/Search1.aspx?Page=1",
           "item_url": "https://www.tongli.com.tw/Search1.aspx?Page=1",
           "status_raw": "東立預定出書表（未標出版日）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -255,22 +255,22 @@
       "list_price": "NT$140",
       "url": "https://www.kingstone.com.tw/basic/2019462378884/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
-      "updated_at": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
+      "updated_at": "2026-12-26T20:55:49+08:00",
       "sources": {
         "kingstone_gl": {
           "first_seen": "2026-12-22T19:25:30+08:00",
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462378884/",
           "status_raw": "2027/01/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         },
         "tongli_yotei": {
           "first_seen": "2026-12-24T01:14:49+08:00",
           "url": "https://www.tongli.com.tw/Search1.aspx?Page=1",
           "item_url": "https://www.tongli.com.tw/Search1.aspx?Page=1",
           "status_raw": "東立預定出書表（未標出版日）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -313,7 +313,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462366423/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T08:44:14+08:00",
       "sources": {
         "kingstone_gl": {
@@ -321,7 +321,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462366423/",
           "status_raw": "2027/01/28 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -364,7 +364,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462366553/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T08:44:14+08:00",
       "sources": {
         "kingstone_gl": {
@@ -372,7 +372,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462366553/",
           "status_raw": "2027/01/28 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -415,7 +415,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462389743/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T08:44:14+08:00",
       "sources": {
         "kingstone_gl": {
@@ -423,7 +423,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462389743/",
           "status_raw": "2027/01/28 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -466,7 +466,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462390602/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T08:44:14+08:00",
       "sources": {
         "kingstone_gl": {
@@ -474,7 +474,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462390602/",
           "status_raw": "2027/01/28 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -517,7 +517,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462391074/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T08:44:14+08:00",
       "sources": {
         "kingstone_gl": {
@@ -525,7 +525,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462391074/",
           "status_raw": "2027/01/28 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -568,7 +568,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462323709/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -576,7 +576,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462323709/",
           "status_raw": "2027/01/21 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -619,7 +619,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462339588/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -627,7 +627,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462339588/",
           "status_raw": "2027/01/21 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -670,7 +670,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462376460/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -678,7 +678,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462376460/",
           "status_raw": "2026/12/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -721,7 +721,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462376590/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -729,7 +729,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462376590/",
           "status_raw": "2026/12/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -772,7 +772,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462376750/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -780,7 +780,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462376750/",
           "status_raw": "2026/12/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -823,7 +823,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462376910/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -831,7 +831,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462376910/",
           "status_raw": "2026/12/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -874,7 +874,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462353010/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -882,7 +882,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462353010/",
           "status_raw": "2026/12/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -925,7 +925,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462334828/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -933,7 +933,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462334828/",
           "status_raw": "2026/12/21 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -976,7 +976,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462304067/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -984,7 +984,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462304067/",
           "status_raw": "2026/12/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1027,7 +1027,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462304487/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1035,7 +1035,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462304487/",
           "status_raw": "2026/12/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1078,7 +1078,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462345657/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1086,7 +1086,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462345657/",
           "status_raw": "2026/12/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1129,7 +1129,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462348733/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1137,7 +1137,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462348733/",
           "status_raw": "2026/12/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1180,7 +1180,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462318712/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1188,7 +1188,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462318712/",
           "status_raw": "2026/12/11 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1231,7 +1231,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462335030/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1239,7 +1239,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462335030/",
           "status_raw": "2026/12/11 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1282,7 +1282,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462310396/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1290,7 +1290,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462310396/",
           "status_raw": "2026/12/10 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1333,7 +1333,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462352488/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1341,7 +1341,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462352488/",
           "status_raw": "2026/12/09 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1384,7 +1384,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462352518/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1392,7 +1392,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462352518/",
           "status_raw": "2026/12/09 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1435,7 +1435,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462318842/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1443,7 +1443,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462318842/",
           "status_raw": "2026/12/04 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1486,7 +1486,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462328179/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1494,7 +1494,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462328179/",
           "status_raw": "2026/12/03 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1537,7 +1537,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462317470/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1545,7 +1545,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462317470/",
           "status_raw": "2026/12/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1588,7 +1588,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462349785/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-24T06:53:02+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1596,7 +1596,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462349785/",
           "status_raw": "2026/12/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1639,7 +1639,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462349815/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-24T06:53:02+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1647,7 +1647,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462349815/",
           "status_raw": "2026/12/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1690,7 +1690,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462309697/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1698,7 +1698,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462309697/",
           "status_raw": "2026/11/26 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1741,7 +1741,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462300649/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1749,7 +1749,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462300649/",
           "status_raw": "2026/11/20 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1792,7 +1792,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462329091/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1800,7 +1800,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462329091/",
           "status_raw": "2026/11/18 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1843,7 +1843,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462292845/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1851,7 +1851,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462292845/",
           "status_raw": "2026/11/16 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1894,7 +1894,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462300809/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1902,7 +1902,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462300809/",
           "status_raw": "2026/11/13 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1945,7 +1945,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462301011/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -1953,7 +1953,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462301011/",
           "status_raw": "2026/11/12 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -1996,7 +1996,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462321125/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2004,7 +2004,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462321125/",
           "status_raw": "2026/11/12 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2047,7 +2047,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462320463/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2055,7 +2055,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462320463/",
           "status_raw": "2026/11/11 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2098,7 +2098,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462292975/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2106,7 +2106,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462292975/",
           "status_raw": "2026/11/09 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2149,7 +2149,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462294719/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2157,7 +2157,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462294719/",
           "status_raw": "2026/11/09 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2200,7 +2200,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462290971/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2208,7 +2208,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462290971/",
           "status_raw": "2026/11/05 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2251,7 +2251,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462273653/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2259,7 +2259,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462273653/",
           "status_raw": "2026/11/04 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2302,7 +2302,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462278993/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2310,7 +2310,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462278993/",
           "status_raw": "2026/10/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2353,7 +2353,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462289692/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2361,7 +2361,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462289692/",
           "status_raw": "2026/10/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2404,7 +2404,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462256625/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2412,7 +2412,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462256625/",
           "status_raw": "2026/10/21 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2455,7 +2455,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462262244/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2463,7 +2463,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462262244/",
           "status_raw": "2026/10/21 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2506,7 +2506,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462263456/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2514,7 +2514,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462263456/",
           "status_raw": "2026/10/19 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2557,7 +2557,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462282938/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2565,7 +2565,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462282938/",
           "status_raw": "2026/10/15 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2608,7 +2608,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462256465/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2616,7 +2616,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462256465/",
           "status_raw": "2026/10/12 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2659,7 +2659,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462229810/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2667,7 +2667,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462229810/",
           "status_raw": "2026/10/05 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2710,7 +2710,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462230359/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2718,7 +2718,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462230359/",
           "status_raw": "2026/10/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2761,7 +2761,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462230489/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2769,7 +2769,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462230489/",
           "status_raw": "2026/10/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2812,7 +2812,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462230649/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2820,7 +2820,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462230649/",
           "status_raw": "2026/10/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2863,7 +2863,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462230779/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2871,7 +2871,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462230779/",
           "status_raw": "2026/10/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2914,7 +2914,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462228318/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2922,7 +2922,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462228318/",
           "status_raw": "2026/09/30 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -2965,7 +2965,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462228868/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -2973,7 +2973,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462228868/",
           "status_raw": "2026/09/30 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3016,7 +3016,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462228998/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3024,7 +3024,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462228998/",
           "status_raw": "2026/09/30 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3067,7 +3067,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462216087/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3075,7 +3075,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462216087/",
           "status_raw": "2026/09/18 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3118,7 +3118,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462251125/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3126,7 +3126,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462251125/",
           "status_raw": "2026/09/16 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3169,7 +3169,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462251675/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3177,7 +3177,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462251675/",
           "status_raw": "2026/09/16 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3220,7 +3220,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462201090/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3228,7 +3228,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462201090/",
           "status_raw": "2026/09/10 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3271,7 +3271,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462221074/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3279,7 +3279,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462221074/",
           "status_raw": "2026/09/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3322,7 +3322,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462221494/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3330,7 +3330,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462221494/",
           "status_raw": "2026/09/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3373,7 +3373,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462208594/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3381,7 +3381,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462208594/",
           "status_raw": "2026/08/26 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3424,7 +3424,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462195160/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3432,7 +3432,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462195160/",
           "status_raw": "2026/08/20 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3475,7 +3475,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462153658/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3483,7 +3483,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462153658/",
           "status_raw": "2026/08/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3526,7 +3526,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462188049/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3534,7 +3534,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462188049/",
           "status_raw": "2026/08/06 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3577,7 +3577,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462188179/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3585,7 +3585,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462188179/",
           "status_raw": "2026/08/06 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3628,7 +3628,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462188629/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3636,7 +3636,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462188629/",
           "status_raw": "2026/08/06 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3679,7 +3679,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462067832/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3687,7 +3687,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462067832/",
           "status_raw": "2026/08/03 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3730,7 +3730,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462138914/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3738,7 +3738,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462138914/",
           "status_raw": "2026/07/30 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3781,7 +3781,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462138334/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3789,7 +3789,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462138334/",
           "status_raw": "2026/07/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3832,7 +3832,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462138464/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3840,7 +3840,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462138464/",
           "status_raw": "2026/07/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3883,7 +3883,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462138594/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3891,7 +3891,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462138594/",
           "status_raw": "2026/07/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3934,7 +3934,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462059769/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3942,7 +3942,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462059769/",
           "status_raw": "2026/07/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -3985,7 +3985,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462086734/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -3993,7 +3993,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462086734/",
           "status_raw": "2026/07/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4036,7 +4036,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462133384/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4044,7 +4044,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462133384/",
           "status_raw": "2026/07/20 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4087,7 +4087,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462133414/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4095,7 +4095,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462133414/",
           "status_raw": "2026/07/20 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4138,7 +4138,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462161691/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4146,7 +4146,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462161691/",
           "status_raw": "2026/07/15 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4189,7 +4189,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462127765/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4197,7 +4197,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462127765/",
           "status_raw": "2026/07/10 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4240,7 +4240,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462129509/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4248,7 +4248,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462129509/",
           "status_raw": "2026/07/03 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4291,7 +4291,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462111696/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4299,7 +4299,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462111696/",
           "status_raw": "2026/06/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4342,7 +4342,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462087816/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4350,7 +4350,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462087816/",
           "status_raw": "2026/06/26 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4393,7 +4393,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462110514/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4401,7 +4401,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462110514/",
           "status_raw": "2026/06/26 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4444,7 +4444,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462101529/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4452,7 +4452,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462101529/",
           "status_raw": "2026/06/25 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4495,7 +4495,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462103103/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4503,7 +4503,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462103103/",
           "status_raw": "2026/06/25 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4546,7 +4546,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462104445/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4554,7 +4554,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462104445/",
           "status_raw": "2026/06/25 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4597,7 +4597,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462089070/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4605,7 +4605,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462089070/",
           "status_raw": "2026/06/24 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4648,7 +4648,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462130888/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4656,7 +4656,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462130888/",
           "status_raw": "2026/06/19 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4699,7 +4699,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462130918/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4707,7 +4707,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462130918/",
           "status_raw": "2026/06/19 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4750,7 +4750,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462131090/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4758,7 +4758,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462131090/",
           "status_raw": "2026/06/19 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4801,7 +4801,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462131120/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4809,7 +4809,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462131120/",
           "status_raw": "2026/06/19 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4852,7 +4852,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462131380/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4860,7 +4860,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462131380/",
           "status_raw": "2026/06/19 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4903,7 +4903,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462099857/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4911,7 +4911,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462099857/",
           "status_raw": "2026/06/18 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -4954,7 +4954,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462116356/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -4962,7 +4962,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462116356/",
           "status_raw": "2026/06/15 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5005,7 +5005,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462072829/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5013,7 +5013,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462072829/",
           "status_raw": "2026/06/12 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5056,7 +5056,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462104285/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5064,7 +5064,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462104285/",
           "status_raw": "2026/06/10 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5107,7 +5107,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462114642/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5115,7 +5115,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462114642/",
           "status_raw": "2026/06/10 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5158,7 +5158,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462072959/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5166,7 +5166,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462072959/",
           "status_raw": "2026/06/05 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5209,7 +5209,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462088868/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5217,7 +5217,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462088868/",
           "status_raw": "2026/05/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5260,7 +5260,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462088998/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5268,7 +5268,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462088998/",
           "status_raw": "2026/05/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5311,7 +5311,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462060208/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5319,7 +5319,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462060208/",
           "status_raw": "2026/05/27 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5362,7 +5362,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462049852/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5370,7 +5370,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462049852/",
           "status_raw": "2026/05/15 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5413,7 +5413,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462075615/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5421,7 +5421,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462075615/",
           "status_raw": "2026/05/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5464,7 +5464,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462076087/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5472,7 +5472,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462076087/",
           "status_raw": "2026/05/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5515,7 +5515,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462071877/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5523,7 +5523,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462071877/",
           "status_raw": "2026/05/13 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5566,7 +5566,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462067542/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5574,7 +5574,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462067542/",
           "status_raw": "2026/05/07 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5617,7 +5617,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462067672/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5625,7 +5625,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462067672/",
           "status_raw": "2026/05/07 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5668,7 +5668,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462023876/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5676,7 +5676,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462023876/",
           "status_raw": "2026/04/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5719,7 +5719,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462054139/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5727,7 +5727,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462054139/",
           "status_raw": "2026/04/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5770,7 +5770,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462056003/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5778,7 +5778,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462056003/",
           "status_raw": "2026/04/29 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5821,7 +5821,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462028376/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5829,7 +5829,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462028376/",
           "status_raw": "2026/04/27 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5872,7 +5872,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462032021/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5880,7 +5880,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462032021/",
           "status_raw": "2026/04/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5923,7 +5923,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462032151/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5931,7 +5931,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462032151/",
           "status_raw": "2026/04/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -5974,7 +5974,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462032311/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -5982,7 +5982,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462032311/",
           "status_raw": "2026/04/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6025,7 +6025,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462033523/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6033,7 +6033,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462033523/",
           "status_raw": "2026/04/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6076,7 +6076,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462033653/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6084,7 +6084,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462033653/",
           "status_raw": "2026/04/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6127,7 +6127,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462031079/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6135,7 +6135,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462031079/",
           "status_raw": "2026/04/16 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6178,7 +6178,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462031109/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6186,7 +6186,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462031109/",
           "status_raw": "2026/04/16 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6229,7 +6229,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462028246/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6237,7 +6237,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462028246/",
           "status_raw": "2026/04/09 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6280,7 +6280,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019461990940/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6288,7 +6288,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019461990940/",
           "status_raw": "2026/04/08 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6331,7 +6331,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462027324/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6339,7 +6339,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462027324/",
           "status_raw": "2026/04/07 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6382,7 +6382,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019461984291/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6390,7 +6390,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019461984291/",
           "status_raw": "2026/03/31 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6433,7 +6433,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462004004/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6441,7 +6441,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462004004/",
           "status_raw": "2026/03/26 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6484,7 +6484,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019461972540/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6492,7 +6492,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019461972540/",
           "status_raw": "2026/03/20 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6535,7 +6535,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462002550/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6543,7 +6543,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462002550/",
           "status_raw": "2026/03/19 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6586,7 +6586,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019461972700/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -6594,7 +6594,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019461972700/",
           "status_raw": "2026/03/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6740,7 +6740,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9608",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T16:44:41+08:00",
       "sources": {
         "yurihime_news": {
@@ -6748,14 +6748,14 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9608",
           "status_raw": "※B6判 定価：880円（税込） 12月17日（木）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         },
         "rakuten_yurihime": {
           "first_seen": "2026-12-23T16:44:41+08:00",
           "url": "https://books.rakuten.co.jp/search?sitem=%E7%99%BE%E5%90%88%E5%A7%AB%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9&e=4",
           "item_url": "https://books.rakuten.co.jp/rb/18855420/?l-id=search-c-item-text-02",
           "status_raw": "入荷予約（入荷次第発送）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6798,7 +6798,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9608",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -6806,7 +6806,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9608",
           "status_raw": "※B6判 定価：880円（税込） 12月17日（木）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6849,7 +6849,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9608",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-26T03:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -6857,7 +6857,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9608",
           "status_raw": "※B5判 定価：2970円（税込） 12月25日（金）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6906,7 +6906,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -6914,7 +6914,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
           "status_raw": "※B5判 定価：935円（税込） 11月18日（水）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -6957,7 +6957,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -6965,7 +6965,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
           "status_raw": "※B6判 定価：880円（税込） 11月18日（水）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7008,7 +7008,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -7016,7 +7016,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
           "status_raw": "※B6判 定価：880円（税込） 11月18日（水）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7059,7 +7059,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -7067,7 +7067,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9556",
           "status_raw": "※B6判 定価：880円（税込） 11月18日（水）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7110,7 +7110,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9540",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -7118,7 +7118,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9540",
           "status_raw": "※B6判 定価：880円（税込） 10月28日（水）発売 『ゆるゆり』25巻（著：なもり） ※A5判 定価：1430円（税込） 10月28日（水）発売 『ゆるゆり』25巻特装版（著：なもり） みんななら、もっと楽しくなれる。 ふたりなら、もっと親しくなれる。 ＼言いたいことがある／ 開幕は吉川ちなつから杉浦綾乃に宣戦布告、向日葵に伝えたい気持ちがあって走り出す大室櫻子。そして(ハロウィンで)襲われる生徒会！ 大波乱の影で千歳、京子、櫻子が考えごとをしたり、綾乃とあかりが「秘密の関係」になったり！ あ、船見結衣はアクスタになりました…ポッキリしたけど。そんな25巻、仕上がってます！ 特装版は描き下ろし漫画収録［寄り道がやってきた！］付き!! ■購入特典 ※特典はなくなり次第終了になります ●yhc ※A5判 定価：1089円（税込） 10月28日（水）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7161,7 +7161,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9518",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -7169,7 +7169,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9518",
           "status_raw": "※B6判 定価：897円（税込） 10月16日（金）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7212,7 +7212,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9518",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -7220,7 +7220,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9518",
           "status_raw": "※B6判 定価：880円（税込） 10月16日（金）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7263,7 +7263,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9518",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -7271,7 +7271,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9518",
           "status_raw": "※B6判 定価：880円（税込） 10月16日（金）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7314,7 +7314,7 @@
       "list_price": null,
       "url": "https://www.ichijinsha.co.jp/yurihime/news/#9486",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "yurihime_news": {
@@ -7322,7 +7322,7 @@
           "url": "https://www.ichijinsha.co.jp/yurihime/news/",
           "item_url": "https://www.ichijinsha.co.jp/yurihime/news/#9486",
           "status_raw": "※B6判 定価：880円（税込） 9月16日（水）",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7671,7 +7671,7 @@
       "list_price": null,
       "url": "https://books.rakuten.co.jp/rb/18953161/?l-id=search-c-item-text-01",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-25T08:11:33+08:00",
       "sources": {
         "rakuten_yurihime": {
@@ -7679,7 +7679,7 @@
           "url": "https://books.rakuten.co.jp/search?sitem=%E7%99%BE%E5%90%88%E5%A7%AB%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9&e=4",
           "item_url": "https://books.rakuten.co.jp/rb/18953161/?l-id=search-c-item-text-01",
           "status_raw": "予約受付中",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7722,7 +7722,7 @@
       "list_price": null,
       "url": "https://books.rakuten.co.jp/rb/18898354/?l-id=search-c-item-text-02",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "rakuten_yurihime": {
@@ -7730,7 +7730,7 @@
           "url": "https://books.rakuten.co.jp/search?sitem=%E7%99%BE%E5%90%88%E5%A7%AB%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9&e=4",
           "item_url": "https://books.rakuten.co.jp/rb/18898354/?l-id=search-c-item-text-03",
           "status_raw": "予約受付中",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7773,7 +7773,7 @@
       "list_price": null,
       "url": "https://books.rakuten.co.jp/rb/18898347/?l-id=search-c-item-text-03",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "rakuten_yurihime": {
@@ -7781,7 +7781,7 @@
           "url": "https://books.rakuten.co.jp/search?sitem=%E7%99%BE%E5%90%88%E5%A7%AB%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9&e=4",
           "item_url": "https://books.rakuten.co.jp/rb/18898347/?l-id=search-c-item-text-04",
           "status_raw": "予約受付中",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7824,7 +7824,7 @@
       "list_price": null,
       "url": "https://books.rakuten.co.jp/rb/18898336/?l-id=search-c-item-text-04",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "rakuten_yurihime": {
@@ -7832,7 +7832,7 @@
           "url": "https://books.rakuten.co.jp/search?sitem=%E7%99%BE%E5%90%88%E5%A7%AB%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9&e=4",
           "item_url": "https://books.rakuten.co.jp/rb/18898336/?l-id=search-c-item-text-05",
           "status_raw": "予約受付中",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7875,7 +7875,7 @@
       "list_price": null,
       "url": "https://books.rakuten.co.jp/rb/18898337/?l-id=search-c-item-text-05",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "rakuten_yurihime": {
@@ -7883,7 +7883,7 @@
           "url": "https://books.rakuten.co.jp/search?sitem=%E7%99%BE%E5%90%88%E5%A7%AB%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9&e=4",
           "item_url": "https://books.rakuten.co.jp/rb/18898337/?l-id=search-c-item-text-06",
           "status_raw": "予約受付中",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7929,7 +7929,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462344605/",
       "first_seen": "2026-12-22T21:48:59+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -7937,7 +7937,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462344605/",
           "status_raw": "2026/12/09 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -7978,7 +7978,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462230519/",
       "first_seen": "2026-12-22T21:48:59+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -7986,7 +7986,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462230519/",
           "status_raw": "2026/10/02 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8027,7 +8027,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462136750/",
       "first_seen": "2026-12-22T21:48:59+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8035,7 +8035,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462136750/",
           "status_raw": "2026/07/08 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8076,7 +8076,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2018631037652/",
       "first_seen": "2026-12-23T16:44:41+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T16:44:41+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8084,7 +8084,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2018631037652/",
           "status_raw": "2027/01/20 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8125,7 +8125,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462396994/",
       "first_seen": "2026-12-23T16:44:41+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-23T16:44:41+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8133,7 +8133,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462396994/",
           "status_raw": "2026/12/30 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8171,7 +8171,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462268086/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8179,7 +8179,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462268086/",
           "status_raw": "2026/11/05 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8222,7 +8222,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462268116/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8230,7 +8230,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc",
           "item_url": "https://www.kingstone.com.tw/basic/2019462268116/",
           "status_raw": "2026/11/05 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8273,7 +8273,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462233695/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8281,7 +8281,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462233695/",
           "status_raw": "2026/09/24 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8324,7 +8324,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462211907/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8332,7 +8332,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462211907/",
           "status_raw": "2026/08/26 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8375,7 +8375,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462086864/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8383,7 +8383,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5Ijo1LCJQdWJEYXRlIjoiMjAyNi0xMS0wNVQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMjkwOTcxIn0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462086864/",
           "status_raw": "2026/07/23 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8426,7 +8426,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462099987/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8434,7 +8434,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462099987/",
           "status_raw": "2026/06/18 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8477,7 +8477,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462075745/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8485,7 +8485,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462075745/",
           "status_raw": "2026/05/14 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8528,7 +8528,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462041146/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8536,7 +8536,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462041146/",
           "status_raw": "2026/04/15 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8579,7 +8579,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462027584/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8587,7 +8587,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462027584/",
           "status_raw": "2026/04/07 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -8630,7 +8630,7 @@
       "list_price": null,
       "url": "https://www.kingstone.com.tw/basic/2019462025160/",
       "first_seen": "2026-12-22T19:25:30+08:00",
-      "last_seen": "2026-12-26T13:47:30+08:00",
+      "last_seen": "2026-12-26T20:55:49+08:00",
       "updated_at": "2026-12-22T21:48:59+08:00",
       "sources": {
         "kingstone_gl": {
@@ -8638,7 +8638,7 @@
           "url": "https://www.kingstone.com.tw/book/pb/?dis=list&sort=pu_desc&cursor=eyJDb250ZXh0IjoiMzk5MDNFMzQ4REFFN0M2Qzg1QzE4QkEwMjBGODgwOUE2ODJBRjIxQTI5NDkzMUZERjdGQUJDNEVFMzcxMEYzNSIsIldlYjMwUXR5IjoxLCJQdWJEYXRlIjoiMjAyNi0wNi0yNlQwMDowMDowMCIsIlNQcmljZSI6MTMzLCJLbUNvZGUiOiIyMDE5NDYyMTEwNTE0In0&cursorDirection=next#allProducts",
           "item_url": "https://www.kingstone.com.tw/basic/2019462025160/",
           "status_raw": "2026/04/01 出版",
-          "last_seen": "2026-12-26T13:47:30+08:00"
+          "last_seen": "2026-12-26T20:55:49+08:00"
         }
       },
       "events": [
@@ -9550,6 +9550,43 @@
         "tw:當我們的愛情綻放時異世界戀愛百合短篇漫畫精選合集:全 => referer:HTTP 403",
         "tw:安達與島村:6 => referer:HTTP 403",
         "tw:安達與島村:5 => referer:HTTP 403"
+      ]
+    },
+    {
+      "at": "2026-12-26T20:55:50+08:00",
+      "stats": {
+        "tongli_yotei": {
+          "rows": 50,
+          "items": 3
+        },
+        "kingstone_gl": {
+          "pages": 3,
+          "items": 144
+        },
+        "yurihime_news": {
+          "articles": 10,
+          "monthly_posts": 5,
+          "matched": 12,
+          "items": 12
+        },
+        "rakuten_yurihime": {
+          "cards": 7,
+          "skipped_digital": 1,
+          "items": 6
+        }
+      },
+      "errors": [],
+      "new": 0,
+      "updated": 3,
+      "covers_todo": 5,
+      "covers_ok": 0,
+      "covers_failed": 5,
+      "covers_fail_detail": [
+        "tw:「可愛」有時令人痛苦。:1:首刷限定版 => referer:HTTP 403",
+        "tw:當我們的愛情綻放時異世界戀愛百合短篇漫畫精選合集:全 => referer:HTTP 403",
+        "tw:安達與島村:6 => referer:HTTP 403",
+        "tw:安達與島村:5 => referer:HTTP 403",
+        "tw:badgirl不良少女:3 => referer:HTTP 403"
       ]
     }
   ],
